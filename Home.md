@@ -11,71 +11,69 @@ Welcome to the pygame-learning wiki!
 
 **Duration:** Minimum 12 Lessons
 
-# Content Page
+# Content
 
-## Lesson 1
+**Lesson 1**
 
 The objective of this lesson:
 - Pygame Basics
 - Creating Text Objects in Pygame (I)
 
-## Lesson 2
+**Lesson 2**
 
 The objective of this lesson:
 - Creating Text Objects in Pygame (II)
 
-## Lesson 3
+**Lesson 3**
 
 The objective of this lesson:
 - Development Strategy:
 - Digital Scoreboard - only text
 
-## Lesson 4
+**Lesson 4**
 
 The objective of this lesson:
 - Drawing Objects in Pygame (I)
 
-## Lesson 5
+**Lesson 5**
 
 The objective of this lesson:
 - Drawing Objects in Pygame (lI) + Text
 
-## Lesson 6
+**Lesson 6**
 
 The objective of this lesson:
 - Development Plan
 - Digital Scoreboard + Bar
 
-## Lesson 7
+**Lesson 7**
 
 The objective of this lesson:
 - Inserting Images
 
-## Lesson 8
+**Lesson 8**
 
 The objective of this lesson:
 - Transition of states 
 
-## Lesson 9
+**Lesson 9**
 
 The objective of this lesson:
 - Development Plan
 - Digital Scoreboard + Image + Transition
 
-## Lesson 10
+**Lesson 10**
 
 The objective of this lesson:
 - Creating a countdown
 
-## Lesson 11
+**Lesson 11**
 
 The objective of this lesson:
 - Text box Input
 
-## Lesson 12
+**Lesson 12**
 
 The objective of this lesson:
 - Development Plan
 - Countdown Transition
-
-[Main Code](https://github.com/tlcDataScience/pygame-learning/tree/main/Pygame%20build-up/L12%20-%20Countdown)
