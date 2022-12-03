@@ -1,11 +1,11 @@
-## Objective 
+# Objective 
 
 In this lesson, we will cover
 - Pygame Basics
 - Creating Text Objects in Pygame (I)
 
 
-## Setting up the Pygame Window
+# Setting up the Pygame Window
 
 Let's begin with running a sample code using Python pygame.
 
@@ -35,7 +35,7 @@ while True :
     pygame.display.update()
 ```
 
-## Understanding how the game renders the data for Pygame
+# Understanding how the game renders the data for Pygame
 
 Breaking down the sample code that was given, pygame can be easily read by looking at 
 1. setting up of the screen 
@@ -107,8 +107,7 @@ while True :
     pygame.display.update()
 ```
 
-
-## Changing Screen Colour
+# Changing Screen Colour
 The background colour of the screen is white is (255, 255, 255). Try following the table and changing the values of the table to see what other colours can be created. 
 
 | BACKGROUND | Colour | 
