@@ -1,5 +1,8 @@
 ## Setting up the Pygame Window
 
+Let's begin with running a sample code using Python pygame.
+
+**Sample Code**
 ```python
 import pygame
 
@@ -25,8 +28,112 @@ while True :
     pygame.display.update()
 ```
 
-
-
 ## Understanding how the game renders the data for Pygame
+
+Breaking down the sample code that was given, pygame can be easily read by looking at 
+1. the setting up of the screen 
+2. the reading of the inputs during the game runtime
+3. seeing the updates
+
+The following lines of code:
+
+**Loads in pygame module and initialises a pygame environment** 
+```Python
+import pygame
+pygame.init()
+```
+
+**Sets up the parameters for the screen and creates a window**
+
+In this instance, we have see the color to white (255, 255, 255) with a window size of 400 x 300 pixels 
+```Python
+# Colours
+BACKGROUND = (255, 255, 255)
+ 
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+ 
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+```
+
+**Creating a loop to run the pygame**
+
+Within the while loops, we need to continuously listen to pygame.events. We will also need to run refresh pygame display screen.
+
+```Python 
+while True :
+    # Get inputs
+    for event in pygame.event.get() :
+      pass
+ 
+    # Render elements of the game
+    WINDOW.fill(BACKGROUND)
+    pygame.display.update()
+```
+
 ## Changing Screen Size
-## Changing Screen Color
+In order to change the size of the screen, we can change the dimensions. Try to adjust the values for the WIDTH and HEIGHT
+
+```python
+import pygame
+
+pygame.init()
+ 
+# Colours
+BACKGROUND = (255, 255, 255)
+ 
+# Game Setup
+WINDOW_WIDTH = 400 ### CHANGE THE WIDTH HERE
+WINDOW_HEIGHT = 300 ### CHANGE THE HEIGHT HERE
+ 
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+ 
+# The main game loop
+while True :
+    # Get inputs
+    for event in pygame.event.get() :
+      pass
+ 
+    # Render elements of the game
+    WINDOW.fill(BACKGROUND)
+    pygame.display.update()
+```
+
+
+## Changing Screen Colour
+The background colour of the screen is white is (255, 255, 255). Try following the table and changing the values of the table to see what other colours can be created. 
+
+| BACKGROUND | Colour | 
+| ---------- | ------ |
+| (255, 255, 255) | White |
+| (255, 0, 0) | |
+| (0, 255, 0) | |
+| (0, 0, 255) | | 
+
+*Fill up the table with the respective colours*
+
+```python
+import pygame
+
+pygame.init()
+ 
+# Colours
+BACKGROUND = (255, 255, 255) ### CHANGE THE COLOUR HER
+ 
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+ 
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+ 
+# The main game loop
+while True :
+    # Get inputs
+    for event in pygame.event.get() :
+      pass
+ 
+    # Render elements of the game
+    WINDOW.fill(BACKGROUND)
+    pygame.display.update()
+```
