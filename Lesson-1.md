@@ -1,3 +1,10 @@
+## Objective 
+
+In this lesson, we will cover
+- Pygame Basics
+- Creating Text Objects in Pygame (I)
+
+
 ## Setting up the Pygame Window
 
 Let's begin with running a sample code using Python pygame.
@@ -31,9 +38,9 @@ while True :
 ## Understanding how the game renders the data for Pygame
 
 Breaking down the sample code that was given, pygame can be easily read by looking at 
-1. the setting up of the screen 
-2. the reading of the inputs during the game runtime
-3. seeing the updates
+1. setting up of the screen 
+2. reading of the inputs during the game runtime
+3. updating
 
 The following lines of code:
 
@@ -138,4 +145,49 @@ while True :
     pygame.display.update()
 ```
 
-[Link](https://github.com/tlcDataScience/pygame-learning/tree/main/Pygame%20build-up/L1)
+
+## Adding keyboard inputs 
+To add keyboard inputs, we need to trigger it through the events. 
+
+```python
+import pygame
+
+pygame.init()
+
+r, g, b = 0, 0, 0
+ 
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+ 
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+ 
+# The main game loop
+while True :
+    # Get inputs
+    for event in pygame.event.get() :
+      if event.type == pygame.KEYDOWN:
+          if event.key == pygame.K_a:
+            r = 255
+          if event.key == pygame.K_z:
+            r = 0
+          if event.key == pygame.K_s:
+            g = 255
+          if event.key == pygame.K_x:
+            g = 0
+          if event.key == pygame.K_d:
+            b = 255
+          if event.key == pygame.K_c:
+            b = 0
+          
+
+    BACKGROUND = (r, g, b)                
+    # Render elements of the game
+    WINDOW.fill(BACKGROUND)
+    pygame.display.update()
+```
+
+
+
+
+All code in this lesson can be found [here](https://github.com/tlcDataScience/pygame-learning/tree/main/Pygame%20build-up/L1)
