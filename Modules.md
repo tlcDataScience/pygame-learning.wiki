@@ -10,70 +10,60 @@ The objective of this lesson:
 # Lesson 2
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Creating Text Objects in Pygame (II)
 
 # Lesson 3
 
-
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Development Strategy:
+- Digital Scoreboard - only text
 
 # Lesson 4
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Drawing Objects in Pygame (I)
 
 # Lesson 5
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Drawing Objects in Pygame (lI) + Text
 
 # Lesson 6
 
-
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Development Plan
+- Digital Scoreboard + Bar
 
 # Lesson 7
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Inserting Images
 
 # Lesson 8
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Transition of states 
 
 # Lesson 9
 
-
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Development Plan
+- Digital Scoreboard + Image + Transition
 
 # Lesson 10
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Creating a countdown
 
 # Lesson 11
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Text box Input
 
 # Lesson 12
 
 The objective of this lesson:
-- Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Development Plan
+- Countdown Transition
 
 [Main Code](https://github.com/tlcDataScience/pygame-learning/tree/main/Pygame%20build-up/L12%20-%20Countdown)
