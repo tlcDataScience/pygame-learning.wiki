@@ -1,3 +1,5 @@
+## Setting up the Pygame Window
+
 ```python
 import pygame
 
@@ -22,3 +24,9 @@ while True :
     WINDOW.fill(BACKGROUND)
     pygame.display.update()
 ```
+
+
+
+## Understanding how the game renders the data for Pygame
+## Changing Screen Size
+## Changing Screen Color
