@@ -79,7 +79,7 @@ while True :
     pygame.display.update()
 ```
 
-## Changing Screen Size
+# Changing Screen Size
 In order to change the size of the screen, we can change the dimensions. Try to adjust the values for the WIDTH and HEIGHT
 
 ```python
@@ -145,7 +145,7 @@ while True :
 ```
 
 
-## Adding keyboard inputs 
+# Adding keyboard inputs 
 To add keyboard inputs, we need to trigger it through the events. 
 
 ```python
