@@ -7,6 +7,11 @@ The objective of this lesson:
 - Pygame Basics
 - Creating Text Objects in Pygame (I)
 
+## Setting up the Pygame Window
+## Understanding how the game renders the data for Pygame
+## Changing Screen Size
+## Changing Screen Color
+
 # Lesson 2
 
 The objective of this lesson:
