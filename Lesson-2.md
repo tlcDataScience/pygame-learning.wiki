@@ -328,7 +328,7 @@ Now, its your turn to add the functionality. Here's the user requirements
 3. As a user, I want to be able to change my text mid-way if I don't like it
 -- Could I cycle through the alphabets instead of O
 
-## Color Picker v2 (Bonus)
+# Color Picker v2 (Bonus)
 Great job!  Let's make some improvements to our color picker. 
 Our color picker can change the colors along a gradient. Instead of looking at the console, can we display the r,g,b on the screen itself? Even better, I can move the r,g,b values around the screen. In a nutshell, I want the best of both worlds
 
