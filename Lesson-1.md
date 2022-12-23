@@ -1,8 +1,9 @@
 # Objective 
 
-In this lesson, we will cover
+The objective of this lesson:
 - Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Keyboard Inputs
+- Mini Project - Color picker v1
 
 
 # Setting up the Pygame Window
