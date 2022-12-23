@@ -17,12 +17,19 @@ Welcome to the pygame-learning wiki!
 
 The objective of this lesson:
 - Pygame Basics
-- Creating Text Objects in Pygame (I)
+- Keyboard Inputs
+- Mini Project - Color picker v1
+
 
 **Lesson 2**
 
 The objective of this lesson:
-- Creating Text Objects in Pygame (II)
+- Understanding screens
+- Creating Text Objects in Pygame
+-- Different sizes
+-- Different fonts 
+-- Different Position
+- Mini Project - Color picker v2 
 
 **Lesson 3**
 
