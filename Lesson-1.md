@@ -286,5 +286,8 @@ while True :
 
 At this point, we have created a basic colour picker.  For the different combination of colors, we can refer to the console for our favourite choice
 
+# Color Picker - Mini Project
+* Changing the color of the screen base on the values of r, g, b through the use of keyboard inputs.
+
 
 All code in this lesson can be found [here](https://github.com/tlcDataScience/pygame-learning/tree/main/Pygame%20build-up/L1)
