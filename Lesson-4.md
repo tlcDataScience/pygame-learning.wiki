@@ -124,3 +124,8 @@ _todo_
 
 # Draw Polygon
 _todo_
+
+# Task: Draw the sample shapes 
+_todo_ 
+
+# Bonus: Upgrading Digital Scoreboard v3 - making better themes with shapes
