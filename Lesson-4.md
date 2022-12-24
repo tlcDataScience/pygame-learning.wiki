@@ -317,5 +317,155 @@ if __name__ == "__main__":
 <img width="396" alt="Screenshot 2022-12-24 at 11 55 45 AM" src="https://user-images.githubusercontent.com/102406967/209425136-09d53304-5495-4168-b641-c9394ce09476.png">
 
 
+# Moving shapes with keyboard inputs
+```python
+
+# Creating shapes
+
+import pygame
+
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+
+# The main game loop
+
+def main():
+    
+    clock = pygame.time.Clock()
+    pygame.init()
+    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+    BACKGROUND = (255, 255, 255)    
+    PADDING = 20
+
+    run = True
+
+    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
+
+    while run :
+        WINDOW.fill(BACKGROUND)
+        # Get inputs
+        for event in pygame.event.get() :
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_q:
+                    run = False
+                if event.key == pygame.K_w:
+                    h -= 10
+                if event.key == pygame.K_s:
+                    h += 10
+                if event.key == pygame.K_a:
+                    w -= 10
+                if event.key == pygame.K_d:
+                    w += 10
+
+        if w < PADDING:
+            w = PADDING
+        elif w > WINDOW_WIDTH - PADDING:
+            w = WINDOW_WIDTH - PADDING
+
+        if h < PADDING: 
+            h = PADDING
+        elif h > WINDOW_HEIGHT - PADDING:
+            h = WINDOW_HEIGHT - PADDING
+
+        pygame.draw.circle(WINDOW, BLUE, (w,h), 10)
+        
+        pygame.display.flip()
+        clock.tick(60)
+
+if __name__ == "__main__":
+    main()
+
+
+```
+## Continous movement
+
+```python
+        for event in pygame.event.get():
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_q:
+                    run = False
+            # CONTINUOUS
+            keys = pygame.key.get_pressed()
+            if keys[pygame.K_w]:
+                h -= 3
+            if keys[pygame.K_s]:
+                h += 3
+            if keys[pygame.K_a]:
+                w -= 3
+            if keys[pygame.K_d]:
+                w += 3
+
+```
+
+```python
+
+# Creating shapes
+
+import pygame
+
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+
+# The main game loop
+
+def main():
+    
+    clock = pygame.time.Clock()
+    pygame.init()
+    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+    BACKGROUND = (255, 255, 255)    
+    PADDING = 20
+
+    run = True
+
+    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
+
+    while run :
+        WINDOW.fill(BACKGROUND)
+        # Get inputs
+        for event in pygame.event.get():
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_q:
+                    run = False
+            # CONTINUOUS
+            keys = pygame.key.get_pressed()
+            if keys[pygame.K_w]:
+                h -= 3
+            if keys[pygame.K_s]:
+                h += 3
+            if keys[pygame.K_a]:
+                w -= 3
+            if keys[pygame.K_d]:
+                w += 3
+
+        if w < PADDING:
+            w = PADDING
+        elif w > WINDOW_WIDTH - PADDING:
+            w = WINDOW_WIDTH - PADDING
+
+        if h < PADDING: 
+            h = PADDING
+        elif h > WINDOW_HEIGHT - PADDING:
+            h = WINDOW_HEIGHT - PADDING
+
+        pygame.draw.circle(WINDOW, BLUE, (w,h), 10)
+        
+        pygame.display.flip()
+        clock.tick(60)
+
+if __name__ == "__main__":
+    main()
+
+ ```
 
 # Bonus: Upgrading Digital Scoreboard v3 - making better themes with shapes
