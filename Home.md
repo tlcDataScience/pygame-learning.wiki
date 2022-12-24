@@ -5,7 +5,7 @@ Welcome to the pygame-learning wiki!
 
 # Scope of learning
 
-**Pre-requirement:** Knowledge up till Module 4
+**Pre-requirement:** IF ELSE, WHILE LOOP
 
 **Goal:** To give a foundation understanding of Pygame
 
