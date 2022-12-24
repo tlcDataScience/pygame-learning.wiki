@@ -6,7 +6,7 @@
 # Objective
 - Drawing Objects in Pygame (I)
 
-# Drawing Rectangle 
+# Draw Rectangle 
 ```python
 
 # Creating shapes
@@ -118,3 +118,9 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+# Draw Line
+_todo_ 
+
+# Draw Polygon
+_todo_
