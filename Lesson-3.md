@@ -2,6 +2,10 @@
 <img width="511" alt="image" src="https://user-images.githubusercontent.com/102406967/209414857-937264dd-8c0d-4d56-be0f-8ebc0830049f.png">
 <img width="516" alt="image" src="https://user-images.githubusercontent.com/102406967/209414876-a07a9a36-b3aa-48de-b026-e90720e1b64b.png">
 
+# Objective
+- Development Strategy:
+- Digital Scoreboard - only text
+
 # User Guide
 ## Description
 
