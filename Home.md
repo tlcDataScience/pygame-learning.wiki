@@ -40,17 +40,21 @@ The objective of this lesson:
 
 The objective of this lesson:
 - Development Strategy:
-- Digital Scoreboard - only text
+- Digital Scoreboard v1 - only text
+- Digital Scoreboard v2 - with color themes (bonus)
 
 **Lesson 4**
 
 The objective of this lesson:
-- Drawing Objects in Pygame (I)
+- Drawing Objects in Pygame
+- Making a picture
+- Moving Drawn Objects (Keyboard inputs)
 
 **Lesson 5**
 
 The objective of this lesson:
-- Drawing Objects in Pygame (lI) + Text
+- Drawing Objects in Pygame (II) + Text (Concurrently)
+- Moving Drawn Objects (Dynamic bounce)
 
 **Lesson 6**
 
