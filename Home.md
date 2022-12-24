@@ -11,6 +11,11 @@ Welcome to the pygame-learning wiki!
 
 **Duration:** Minimum 12 Lessons
 
+# Learning guidelines
+- Most of the code from the pygame can easily be reference/copied from this learning guide
+- Instructors should focus on explaining the concepts & getting students to understand how to create a simple pygame step-by-step, rather than to have a big bang approach
+
+
 # Content
 
 **Lesson 1**
