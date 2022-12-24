@@ -162,5 +162,7 @@ if __name__ == "__main__":
     main()
 ```
 
-# Additional Features to add 
+# Additional Features to add - Digital Scoreboard v2
+- As a user, I want to be able to select different themes (at least 3) and able to rotate
+- As a user, I want to display past winnings 
 _When the student has additional time_
