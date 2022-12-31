@@ -72,6 +72,235 @@ if __name__ == "__main__":
     main()
 
  ```
+# Color change?
+```python
+
+
+# Creating shapes
+import random
+import pygame
+
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+
+
+ 
+# The main game loop
+
+def main():
+    
+    clock = pygame.time.Clock()
+    pygame.init()
+    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+    BACKGROUND = (255, 255, 255)    
+    PADDING = 20
+
+    run = True
+    c = RED
+    Selection = [GREEN, BLUE]
+
+    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
+
+    move_w = 3
+    move_h = 3
+
+    while run :
+
+        WINDOW.fill(BACKGROUND)
+        # Get inputs
+        for event in pygame.event.get() :
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_q:
+                    run = False
+                if event.key == pygame.K_x:
+                    c = (random.randint(0,255),random.randint(0,255),random.randint(0,255))
+
+        if w < PADDING or w > WINDOW_WIDTH - PADDING:
+            move_w *= -1
+        
+        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
+            move_h *= -1
+
+        # UPDATE
+        w += move_w
+        h += move_h
+
+        pygame.draw.circle(WINDOW, c, (w,h), 10)
+        
+        #pygame.display.update()
+        pygame.display.flip()
+        clock.tick(60)
+
+if __name__ == "__main__":
+    main()
+
+```
+
+Rainbow move
+```python
+
+# Creating shapes
+import random
+import pygame
+
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+
+
+ 
+# The main game loop
+
+def main():
+    
+    clock = pygame.time.Clock()
+    pygame.init()
+    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+    BACKGROUND = (255, 255, 255)    
+    PADDING = 20
+
+    run = True
+    c = RED
+    Selection = [GREEN, BLUE]
+
+    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
+
+    move_w = 3
+    move_h = 3
+
+    while run :
+
+        WINDOW.fill(BACKGROUND)
+        # Get inputs
+        for event in pygame.event.get() :
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_q:
+                    run = False
+                
+        c = (random.randint(0,255),random.randint(0,255),random.randint(0,255))
+
+        if w < PADDING or w > WINDOW_WIDTH - PADDING:
+            move_w *= -1
+        
+        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
+            move_h *= -1
+
+        # UPDATE
+        w += move_w
+        h += move_h
+
+        pygame.draw.circle(WINDOW, c, (w,h), 10)
+        
+        #pygame.display.update()
+        pygame.display.flip()
+        clock.tick(60)
+
+if __name__ == "__main__":
+    main()
+
+```
+Transition 
+``` python
+
+
+# Creating shapes
+import random
+import pygame
+
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+
+
+ 
+# The main game loop
+
+def main():
+    
+    clock = pygame.time.Clock()
+    pygame.init()
+    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+    BACKGROUND = (255, 255, 255)    
+    PADDING = 20
+
+    run = True
+    c = RED
+    Selection = [GREEN, BLUE]
+
+    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
+
+    move_w = 3
+    move_h = 3
+
+    r,g,b = 100, 100, 100
+
+    while run :
+
+        WINDOW.fill(BACKGROUND)
+        # Get inputs
+        for event in pygame.event.get() :
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_q:
+                    run = False
+        
+        if random.randint(0,1) != 0:
+            if r < 255:
+                r += 5
+        else:
+            if r > 0:
+                r -= 5
+
+        if random.randint(0,1) != 0:
+            if b < 255:
+                b += 5
+        else:
+            if b > 0:
+                b -= 5
+
+        if random.randint(0,1) != 0:
+            if g < 255:
+                g += 5
+        else:
+            if g > 0:
+                g -= 5
+
+        c = (r,g,b)
+        print(c)
+
+        if w < PADDING or w > WINDOW_WIDTH - PADDING:
+            move_w *= -1
+        
+        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
+            move_h *= -1
+
+        # UPDATE
+        w += move_w
+        h += move_h
+
+        pygame.draw.circle(WINDOW, c, (w,h), 10)
+        
+        #pygame.display.update()
+        pygame.display.flip()
+        clock.tick(60)
+
+if __name__ == "__main__":
+    main()
+
+
+```
 
 
 Adding text 
