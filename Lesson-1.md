@@ -79,6 +79,9 @@ while True :
     WINDOW.fill(BACKGROUND)
     pygame.display.update()
 ```
+# To force quite the Pygame Window
+- Go to the terminal & hit CTRL-C 
+
 
 # Changing Screen Size
 In order to change the size of the screen, we can change the dimensions. Try to adjust the values for the WIDTH and HEIGHT
