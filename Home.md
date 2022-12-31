@@ -15,6 +15,10 @@ Welcome to the pygame-learning wiki!
 - Most of the code from the pygame can easily be reference/copied from this learning guide
 - Instructors should focus on explaining the concepts & getting students to understand how to create a simple pygame step-by-step, rather than to have a big bang approach
 
+# Style of learning
+- Mixture of mini-projects & projects to allow students to explore & learn
+- Instead of focusing on the final code itself, think about how else can we improve it? Code provided are meant as a guideline. If students propose a better solution, explore that too.
+
 
 # Content
 
