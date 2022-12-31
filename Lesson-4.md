@@ -248,7 +248,7 @@ if __name__ == "__main__":
     main()
 ```
 
-# Task: Draw the sample shapes 
+# Mini Project: Draw the sample shapes 
 <img width="403" alt="image" src="https://user-images.githubusercontent.com/102406967/209419802-62b2a86e-2be3-410d-83f0-6e0037659495.png">
 
 ```python
