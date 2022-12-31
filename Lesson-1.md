@@ -117,6 +117,7 @@ The background colour of the screen is white is (255, 255, 255). Try following t
 | (255, 0, 0) | |
 | (0, 255, 0) | |
 | (0, 0, 255) | | 
+| (0, 0, 0) | | 
 
 *Fill up the table with the respective colours*
 
@@ -126,7 +127,7 @@ import pygame
 pygame.init()
  
 # Colours
-BACKGROUND = (255, 255, 255) ### CHANGE THE COLOUR HER
+BACKGROUND = (255, 255, 255) ### CHANGE THE COLOUR HERE
  
 # Game Setup
 WINDOW_WIDTH = 400
