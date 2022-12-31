@@ -382,7 +382,7 @@ if __name__ == "__main__":
 
 
 ```
-## Continous movement
+# Continous movement
 
 ```python
         for event in pygame.event.get():
@@ -468,4 +468,4 @@ if __name__ == "__main__":
 
  ```
 
-# Bonus: Upgrading Digital Scoreboard v3 - making better themes with shapes
+# Digital Scoreboard v3 - making better themes with shapes (Bonus)
