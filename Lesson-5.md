@@ -1,9 +1,7 @@
 # Objective
-
-Drawing Objects in Pygame (II) + Text (Concurrently)
-Moving Drawn Objects (Dynamic bounce)
-
-
+- Drawing Objects in Pygame + Text (Concurrently)
+- Dynamic moving of Drawn Objects in Pygame (Dynamic bounce)
+- Creating an interactive bar in Pygame
 
 # Dynamic Bounce
 ```python
