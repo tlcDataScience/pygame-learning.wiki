@@ -1,6 +1,4 @@
-**Lesson 2**
-
-The objective of this lesson:
+# Objective
 - Understanding screens
 - Creating Text Objects in Pygame
 -- Different sizes
