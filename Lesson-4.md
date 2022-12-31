@@ -1,12 +1,14 @@
+# Objective
+- Drawing Objects in Pygame
+- Animating Drawn Objects in Pygame
+- Mini Project - Digital Scoreboard v3 - making better themes with shapes
+
 # Creating Shapes
 **Example shapes to create**
 
 <img width="396" alt="Screenshot 2022-12-24 at 11 55 45 AM" src="https://user-images.githubusercontent.com/102406967/209425137-66522ca8-a71a-4d8c-902f-1c2e9fb2bf5b.png">
 
 <img width="403" alt="image" src="https://user-images.githubusercontent.com/102406967/209419802-62b2a86e-2be3-410d-83f0-6e0037659495.png">
-
-# Objective
-- Drawing Objects in Pygame (I)
 
 # Draw Rectangle
 To explain
