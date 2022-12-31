@@ -366,7 +366,7 @@ if __name__ == "__main__":
     main()
 
 ```
-## Percentage
+# Percentage
 We are able to create adjust the width with absolute values. Can we do better with percentage? 
 
 ```python
@@ -426,7 +426,7 @@ if __name__ == "__main__":
     main()
 
 ```
-## Adding the border
+# Adding the border
 The next step is to add a border. We should add it on top of our existing bar so the code to create the bar will appear after
 ```python
         rectangle2 = pygame.Rect(10, 30, max_w, h) # Rect(left, top, width, height)
