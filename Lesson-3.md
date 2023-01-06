@@ -76,6 +76,7 @@ for event in pygame.event.get():
 
 
 # Full Code
+
 https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/main.py
 
 # Digital Scoreboard v2
@@ -85,7 +86,9 @@ https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20b
 _When the student has additional time_
 
 **First Feature**
+
 https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/bonus_1.py
 
 **Second Feature**
+
 https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/bonus_2.py
