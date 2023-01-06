@@ -328,4 +328,4 @@ By the end of this lesson, we have created a basic colour picker. For the differ
 # Color Picker - Mini Project
 
 - Changing the color of the screen base on the values of r, g, b through the use of keyboard inputs
-- Saving our favourite colors of the color picker.
+- Saving our favourite colors of the color picker by using Lists in Python
