@@ -1,4 +1,4 @@
-# Setting up
+**Setting up**
 
 Download Visual Studio Code   
 https://code.visualstudio.com/download
