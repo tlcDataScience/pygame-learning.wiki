@@ -83,7 +83,9 @@ We can also create other variation of the rectange by changing the position, dim
         rectangle3 = pygame.Rect(100, 150, 50, 70) # Rect(left, top, width, height)
         pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
 ```
-Run the following code to see the variations of rectangle.  
+
+Run the following code to see the variations of rectangle.
+
 ```python
 import pygame
 
@@ -126,32 +128,40 @@ def main():
         rectangle3 = pygame.Rect(100, 150, 50, 70) # Rect(left, top, width, height)
         pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
 
-        pygame.display.update()
+        #pygame.display.update()
+        pygame.display.flip()
         clock.tick(60)
 
 if __name__ == "__main__":
     main()
 ```
-Before we move to the next section, think about how can we use this function to create square? 
 
+Before we move to the next section, think about how can we use this function to create square?
 
 # Draw Circle & Ellipses
 
-To explain
+The syntax the creating a pygame.Rect is `Rect(left, top, width, height)`
+We will pass in the values of the top left corner followed by the width and height.
+
+We can then draw the circle by `pygame.draw.circle(WINDOW, BLUE, (50,70), 10)`. For c
 
 ```python
-        shape1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, shape1)
 
-        pygame.draw.circle(WINDOW, BLUE, (50,70), 10) # circle(surface, color, center, radius)
+        rectangle1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
+        pygame.draw.rect(WINDOW, RED, rectangle1)
 
-        shape3 = pygame.Rect(100, 150, 50, 70) # ellipse(surface, color, rect)
-        pygame.draw.ellipse(WINDOW, GREEN, shape3)
+        rectangle2 = pygame.Rect(50, 70, 50, 70) # circle(surface, color, center, radius)
+        pygame.draw.circle(WINDOW, BLUE, (50,70), 10)
+
+        rectangle3 = pygame.Rect(100, 150, 50, 70) # ellipse(surface, color, rect)
+        pygame.draw.ellipse(WINDOW, GREEN, rectangle3)
 ```
 
 Full Code
 
 ```python
+# Creating shapes
+
 import pygame
 
 # Game Setup
@@ -183,15 +193,23 @@ def main():
             if event.type == pygame.KEYDOWN:
                 pass
 
-        shape1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, shape1)
 
-        pygame.draw.circle(WINDOW, BLUE, (50,70), 10) # circle(surface, color, center, radius)
+        rectangle1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
+        pygame.draw.rect(WINDOW, RED, rectangle1)
 
-        shape3 = pygame.Rect(100, 150, 50, 70) # ellipse(surface, color, rect)
-        pygame.draw.ellipse(WINDOW, GREEN, shape3)
-       
-        pygame.display.update()
+        rectangle2 = pygame.Rect(50, 70, 50, 70) # circle(surface, color, center, radius)
+        pygame.draw.circle(WINDOW, BLUE, (50,70), 10)
+
+        rectangle3 = pygame.Rect(100, 150, 50, 70) # ellipse(surface, color, rect)
+        pygame.draw.ellipse(WINDOW, GREEN, rectangle3)
+
+
+        # pygame.draw.rect(WINDOW, BLUE, rectangle1)
+
+        # pygame.draw.circle(WINDOW, BLUE, (200, 90), 40, 2)
+
+        #pygame.display.update()
+        pygame.display.flip()
         clock.tick(60)
 
 if __name__ == "__main__":
