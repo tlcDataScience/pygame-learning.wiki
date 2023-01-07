@@ -1,4 +1,4 @@
-**Setting up**
+# Setting up
 
 Download Visual Studio Code   
 https://code.visualstudio.com/download
@@ -15,6 +15,8 @@ print("Hello World")
 To run the python file, go to terminal & run `python3 main.py` or `py main.py`
 
 To download Pygame, go to terminal & run `pip3 install pygame`
+
+# Sample Pygame
 
 You may now run a sample Pygame code - Bouncing Red Ball
 
