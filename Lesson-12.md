@@ -1,7 +1,7 @@
 # Digital Timer 
 
 # Objective
-- Development Strategy:
+- Development Strategy
 - Countdown Transition
 
 # User Guide
