@@ -75,6 +75,8 @@ for event in pygame.event.get():
 
 # Full Code
 
-__insert code here__
+_insert code here_
 
 # Enhancement
+
+_insert code here_
