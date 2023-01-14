@@ -1,3 +1,5 @@
+![work-in-progress](https://user-images.githubusercontent.com/102406967/212457669-5100e298-a40c-4ab3-8c52-dcc8a3b17b13.png)
+
 # Digital Scoreboard with an interactive Bar and Avatar
 
 # Objective
