@@ -1,3 +1,4 @@
+![work-in-progress](https://user-images.githubusercontent.com/102406967/212457679-6a8ce99d-0ffc-45a1-a368-c25cfefdd94c.png)
 # Objective
 - Drawing Objects in Pygame + Text (Concurrently)
 - Dynamic moving of Drawn Objects in Pygame (Dynamic bounce)
