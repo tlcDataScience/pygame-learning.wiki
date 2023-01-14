@@ -1,6 +1,3 @@
-## Setting up
-
-
 ## Lesson Guides
 
 **[Lesson 1](https://github.com/tlcDataScience/pygame-learning/wiki/Lesson-1)**
