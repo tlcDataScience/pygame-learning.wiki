@@ -1,5 +1,6 @@
+
+![work-in-progress](https://user-images.githubusercontent.com/102406967/212457662-6d88c503-0454-499a-bdc6-53ab675a41a8.png)
 # Digital Timer 
-_Work in Progress_
 
 
 # Objective
