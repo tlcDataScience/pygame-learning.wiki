@@ -2,3 +2,22 @@
 
 The objective of this lesson:
 - Inserting Images
+
+
+# Inserting image in Pygame
+
+
+# Controlling the position of image
+
+
+# Controlling the size of image
+
+
+# Moving the images
+
+# Pasting images 
+
+# Toggling between different images 
+
+# Mini-Project - 
+Able to draw with shapes 
