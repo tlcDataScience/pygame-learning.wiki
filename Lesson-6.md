@@ -174,7 +174,7 @@ if __name__ == "__main__":
     main()
 ```
 
-# Digital Scoreboard with interactive bar v2
+# Enhancement
 ## Additional Features
 - As a user, I want to be able to select different themes (at least 3) - not color but different bar graphs
 - As a user, I want to display past winnings - history records
