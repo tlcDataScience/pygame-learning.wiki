@@ -79,7 +79,7 @@ for event in pygame.event.get():
 
 https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/main.py
 
-# Digital Scoreboard v2
+# Enhancement
 ## Additional Features
 - As a user, I want to be able to select different themes (at least 3) and able to rotate
 - As a user, I want to display past winnings 
