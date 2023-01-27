@@ -1,9 +1,9 @@
 # Digital Scoreboard
-<kbd> <img width="500" alt="image" src="https://user-images.githubusercontent.com/102406967/209414857-937264dd-8c0d-4d56-be0f-8ebc0830049f.png"> </kbd> <br>
+<kbd> <img width="500" alt="image" src="https://user-images.githubusercontent.com/102406967/215045430-322b4c38-7afe-4631-af30-f2508b21dde7.png"> </kbd> <br>
 Display of Digital Scoreboard when score is 0-0
 <br><br>
-<kbd> <img width="500" alt="image" src="https://user-images.githubusercontent.com/102406967/209414876-a07a9a36-b3aa-48de-b026-e90720e1b64b.png"> </kbd> <br>
-Display of Digital Scoreboard when score is 4-0
+<kbd> <img width="500" alt="image" src="https://user-images.githubusercontent.com/102406967/215045605-250aa654-bb8f-4922-8eb5-bfeb2c609e16.png"> </kbd> <br>
+Display of Digital Scoreboard when score is 14-4
 
 # Objective
 - Development Strategy:
