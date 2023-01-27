@@ -93,3 +93,6 @@ for event in pygame.event.get():
 - As a user, I want to display past winnings - history records
 
 _When the student has additional time_
+
+[First Feature](https://github.com/tlcDataScience/pygame-learning/blob/main/Pygame%20build-up/L6/bonus_1.py)
+[Second Feature] (https://github.com/tlcDataScience/pygame-learning/blob/main/Pygame%20build-up/L6/bonus_2.py)
