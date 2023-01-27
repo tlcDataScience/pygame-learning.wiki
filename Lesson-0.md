@@ -6,7 +6,7 @@ https://code.visualstudio.com/download
 Download Python3  
 https://www.python.org/downloads/
 
-Once downloaded, open Visual Studio Code. Within Visual Studio Code navigate to a working folder & create a main.py as the file name. Inside main.py you may copy the following code
+Once downloaded, open Visual Studio Code. Within Visual Studio Code navigate to a working folder & create a main.py as the file name. Inside `main.py` you may copy the following code
 
 ```python
 print("Hello World")
