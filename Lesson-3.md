@@ -1,6 +1,6 @@
 # Digital Scoreboard
-<img width="511" alt="image" src="https://user-images.githubusercontent.com/102406967/209414857-937264dd-8c0d-4d56-be0f-8ebc0830049f.png">
-<img width="516" alt="image" src="https://user-images.githubusercontent.com/102406967/209414876-a07a9a36-b3aa-48de-b026-e90720e1b64b.png">
+<kbd> <img width="511" alt="image" src="https://user-images.githubusercontent.com/102406967/209414857-937264dd-8c0d-4d56-be0f-8ebc0830049f.png"> </kbd> <br>
+<kbd> <img width="516" alt="image" src="https://user-images.githubusercontent.com/102406967/209414876-a07a9a36-b3aa-48de-b026-e90720e1b64b.png"> </kbd> <br>
 
 # Objective
 - Development Strategy:
@@ -34,7 +34,7 @@ Scores are not allowed to be negative in this version. Scores can go up till 20.
 
 ## Description
 
-This Python code is emulate a digital scoreboard for 2 players. User will be able to keep track of the 2 players by entering the input via the keyboard buttons.
+This Python code is emulate a digital scoreboard for 2 players. User will be able to keep track of the 2 players by entering the input via the keyboard buttons. 
 
 ## Screen
 
@@ -45,6 +45,7 @@ This screen will be a basic display of the respective scores of the 2 players. P
 Scores are not allowed to be negative in this version. Scores can go up till 20.
 
 ## Behaviour
+For the keyboard inputs, the following code can be referenced while building your Pygame Code. 
 
 ```python 
 for event in pygame.event.get(): 
@@ -76,19 +77,15 @@ for event in pygame.event.get():
 
 
 # Full Code
-
-https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/main.py
+[Sample Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/main.py)
 
 # Enhancement
 ## Additional Features
 - As a user, I want to be able to select different themes (at least 3) and able to rotate
 - As a user, I want to display past winnings 
+
 _When the student has additional time_
 
-**First Feature**
+[First Feature](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/bonus_1.py)
 
-https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/bonus_1.py
-
-**Second Feature**
-
-https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/bonus_2.py
+[Second Feature](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3%20-%20Digital%20Scoreboard/bonus_2.py)
