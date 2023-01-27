@@ -1,6 +1,7 @@
-![work-in-progress](https://user-images.githubusercontent.com/102406967/212457669-5100e298-a40c-4ab3-8c52-dcc8a3b17b13.png)
-
 # Digital Scoreboard with an interactive Bar and Avatar
+<kbd> <img width="493" alt="image" src="https://user-images.githubusercontent.com/102406967/215033820-0b2cd348-df18-4cbb-98d0-5bf9d56df0d9.png"> </kbd>
+
+
 
 # Objective
 - Development Strategy:
@@ -24,6 +25,14 @@ If Player 1 is 0 and Player 2 is 0, the power bar will be White.
 If Player 1 is 0 and Player 2 is not 0, the power bar will be Blue.  
 If Player 2 is 0 and Player 1 is not 0, the power bar will be Red.
 
+| Player 1 Score | Player 2 Score | Power Bar |
+| :------------: | :------------: | :-------: |
+|       0        |       0        |   White   |
+|       0        |       5        |   Blue    |
+|       5        |       0        |    Red    |
+
+
+
 ## Instruction
 
 | Action           | Outcome                                     |
@@ -36,6 +45,7 @@ If Player 2 is 0 and Player 1 is not 0, the power bar will be Red.
 | Press 'Spacebar' | Exit the Scoreboard                         |
 
 ## Behaviour
+For the keyboard inputs, the following code can be referenced while building your Pygame Code.
 
 ```python 
 for event in pygame.event.get(): 
@@ -68,4 +78,12 @@ for event in pygame.event.get():
 _Insert Link Here_
 
 # Enhancement
-_Insert Details Here_
+## Additional Features
+- As a user, I want to pre-select the avatars first
+- As a user, I want to show the winner after computing the score
+
+_When the student has additional time_
+
+[First Feature](...)
+
+[Second Feature](...)
