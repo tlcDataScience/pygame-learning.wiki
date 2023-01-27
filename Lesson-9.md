@@ -75,7 +75,7 @@ for event in pygame.event.get():
 | Press 'Spacebar' | Exit the Scoreboard                         |
 
 # Full Code
-_Insert Link Here_
+[Sample Code](https://github.com/tlcDataScience/pygame-learning/blob/main/Pygame%20build-up/L9/main.py)
 
 # Enhancement
 ## Additional Features
