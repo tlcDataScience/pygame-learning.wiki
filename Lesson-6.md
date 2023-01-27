@@ -89,7 +89,7 @@ for event in pygame.event.get():
 
 # Enhancement
 ## Additional Features
-- As a user, I want to be able to select different themes (at least 3) - not color but different bar graphs
+- As a user, I want to be able to select different themes (at least 2) - not color but different bar graphs
 - As a user, I want to display past winnings - history records
 
 _When the student has additional time_
