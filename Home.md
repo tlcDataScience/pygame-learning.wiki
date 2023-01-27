@@ -9,7 +9,7 @@ Welcome to the pygame-learning wiki!
 
 **Goal:** To give a foundation understanding of Pygame
 
-**Duration:** Minimum 12 Lessons
+**Duration:** Minimum 12 Lessons (1.5 hour per lesson)
 
 # Learning guidelines
 - Most of the code from the pygame can easily be reference/copied from this learning guide
