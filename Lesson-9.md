@@ -1,6 +1,6 @@
 # Digital Scoreboard with an interactive Bar and Avatar
-<kbd> <img width="493" alt="image" src="https://user-images.githubusercontent.com/102406967/215033820-0b2cd348-df18-4cbb-98d0-5bf9d56df0d9.png"> </kbd>
-
+<kbd> <img width="493" alt="image" src="https://user-images.githubusercontent.com/102406967/215033820-0b2cd348-df18-4cbb-98d0-5bf9d56df0d9.png"> </kbd><br>
+Display of Digital Scoreboard when score is 10-4
 
 
 # Objective
@@ -75,7 +75,7 @@ for event in pygame.event.get():
 | Press 'Spacebar' | Exit the Scoreboard                         |
 
 # Full Code
-[Sample Code](https://github.com/tlcDataScience/pygame-learning/blob/main/Pygame%20build-up/L9/main.py)
+[Sample Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L9/main.py)
 
 # Enhancement
 ## Additional Features
