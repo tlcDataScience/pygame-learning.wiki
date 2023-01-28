@@ -84,6 +84,6 @@ for event in pygame.event.get():
 
 _When the student has additional time_
 
-[First Feature](...)
+[First Feature](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L9/bonus_1.py)
 
 [Second Feature](...)
