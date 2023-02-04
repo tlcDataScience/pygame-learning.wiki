@@ -3,7 +3,7 @@
 The objective of this lesson:
 - Creating a countdown - Basic Timer
 - Creating a countdown - Advance Timer with different color themes 
-
+- Creating a countdown - Advance Timer with an initial input()
 
 # Basic Timer
 
