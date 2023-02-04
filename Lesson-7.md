@@ -4,6 +4,37 @@
 The objective of this lesson:
 - Inserting Images
 
+# Opening an Image in Pygame 
+
+```python 
+import pygame
+
+# Initialize Pygame
+pygame.init()
+
+# Load an image using Pygame
+image = pygame.image.load("Cute Cat.png")
+
+# Set the window size to match the size of the image
+window_size = (image.get_width(), image.get_height())
+
+# Create the window
+window = pygame.display.set_mode(window_size)
+
+# Display the image in the window
+window.blit(image, (0, 0))
+pygame.display.update()
+
+# Wait for the user to close the window
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+# Quit Pygame
+pygame.quit()
+```
 
 # Inserting image in Pygame
 ```python 
