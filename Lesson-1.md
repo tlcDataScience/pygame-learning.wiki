@@ -331,3 +331,69 @@ By the end of this lesson, we have created a basic colour picker. For the differ
 - Saving our favourite colors of the color picker by using Lists in Python
 
 [Raw Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L1/bonus_1.py)
+
+
+# Review Questions 
+
+Question 1. Which Pygame function is used to create a new window?  
+a) Pygame.create_window()  
+b) Pygame.create_surface()  
+c) Pygame.display.set_mode()  
+d) Pygame.display.create_window()  
+
+<details>
+<summary>Answer</summary>
+c) Pygame.display.set_mode()  
+</details>
+
+---
+
+Question 2. Which arguments are required when creating a new Pygame window?  
+a) The window width and height  
+b) The window caption  
+c) The window background color  
+d) Both a and b  
+
+<details>
+<summary>Answer</summary>
+d) Both a and b  
+</details>
+
+---
+
+Question 3. Which Pygame function is used to set the background color of a Pygame window?  
+a) Pygame.display.set_caption()  
+b) Pygame.display.set_background()  
+c) Pygame.Surface.fill()  
+d) Pygame.Surface.set_color()  
+
+<details>
+<summary>Answer</summary>
+c) Pygame.Surface.fill()  
+</details>
+
+---
+
+Question 4. Which argument is used to set the background color of a Pygame window?  
+a) A tuple containing RGB values  
+b) A single integer representing the RGB value  
+c) A string representing the color name  
+d) All of the above  
+
+<details>
+<summary>Answer</summary>
+a) A tuple containing RGB values  
+</details>
+
+---
+
+Question 5. Which Pygame function is used to update the contents of a Pygame window?  
+a) Pygame.display.update()  
+b) Pygame.display.flip()  
+c) Pygame.display.set_mode()  
+d) Pygame.display.set_caption()  
+
+<details>
+<summary>Answer</summary>
+b) Pygame.display.flip()  
+</details>
