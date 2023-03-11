@@ -1,4 +1,13 @@
-# Setting up
+# Replit - Online IDE
+## Create an account
+- https://replit.com/
+
+## Create a new replit
+- Create new replit
+- Use a pygame template 
+
+# Local Setup
+## Setting up
 
 Download Visual Studio Code   
 https://code.visualstudio.com/download
