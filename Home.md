@@ -1,5 +1,7 @@
 Welcome to the pygame-learning wiki!
 
+![image](https://user-images.githubusercontent.com/102406967/224468993-69c951e6-95c1-4263-b28e-2c31db6609e9.png)
+
 <br>
 <br>
 
