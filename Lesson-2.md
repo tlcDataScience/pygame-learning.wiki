@@ -406,3 +406,124 @@ Great job! Let's make some improvements to our color picker.
 Our color picker can change the colors along a gradient. Instead of looking at the console, can we display the r,g,b on the screen itself? Even better, I can move the r,g,b values around the screen. In a nutshell, I want the best of both worlds.
 
 https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L2/bonus_1.py
+
+
+# Review Questions 
+
+Question 1. Which of the following is a benefit of using OOP for rendering screens in Pygame?
+
+a) Allows for easier management of screen elements  
+b) Makes it easier to organize code  
+c) Makes it easier to add new screens to the game  
+d) All of the above  
+
+Answer: d) All of the above
+
+Explanation: OOP allows for a more organized and modular approach to building games, making it easier to manage and add new elements as needed.
+
+---
+
+Question 2. Which Pygame module is used for rendering text objects?  
+
+a) pygame.text  
+b) pygame.font  
+c) pygame.display  
+d) pygame.event  
+
+Answer: b) pygame.font  
+
+Explanation: The pygame.font module provides functions for rendering text objects in Pygame.  
+
+---
+
+Question 3. How can you change the font size of a text object in Pygame?  
+
+a) Using the set_size() function  
+b) Using the set_bold() function  
+c) Using the set_italic() function  
+d) Using the set_height() function  
+
+Answer: d) Using the set_height() function  
+
+Explanation: The set_height() function can be used to set the font size of a text object in Pygame.  
+
+---
+
+Question 4. How can you set the position of a text object in Pygame?  
+
+a) Using the set_position() function  
+b) Using the set_rect() function  
+c) Using the set_anchor() function  
+d) Using the set_xy() function  
+
+Answer: b) Using the set_rect() function  
+
+Explanation: The set_rect() function can be used to set the position of a text object in Pygame.  
+
+---
+
+Question 5. Which of the following is a valid font style option in Pygame?  
+
+a) Bold  
+b) Italic  
+c) Underline  
+d) All of the above  
+
+Answer: d) All of the above  
+
+Explanation: Pygame supports bold, italic, and underline font styles.  
+
+---
+
+Question 6. How can you change the font style of a text object in Pygame?  
+
+a) Using the set_style() function  
+b) Using the set_bold() function  
+c) Using the set_italic() function  
+d) Using the set_underline() function  
+
+Answer: a) Using the set_style() function  
+
+Explanation: The set_style() function can be used to set the font style of a text object in Pygame.  
+
+---
+
+Question 7. How can you load a custom font in Pygame?  
+
+a) Using the load_font() function  
+b) Using the load_ttf() function  
+c) Using the load_custom() function  
+d) Using the load_from_file() function  
+
+Answer: b) Using the load_ttf() function  
+
+Explanation: The load_ttf() function can be used to load a custom TrueType font in Pygame.  
+
+---
+
+Question 8. Which Pygame event is used for keyboard input?  
+
+a) KEY_PRESS  
+b) KEY_DOWN  
+c) KEY_UP  
+d) KEY_EVENT  
+
+Answer: c) KEY_UP  
+
+Explanation: The KEY_UP event is triggered when a keyboard key is released.
+
+---
+
+Question 9. How can you detect which key was pressed during a KEY_DOWN event in Pygame?  
+
+a) Using the key_pressed() function  
+b) Using the key_pressed event attribute  
+c) Using the event.key attribute  
+d) Using the pygame.K_pressed dictionary  
+
+Answer: c) Using the event.key attribute  
+
+Explanation: The event.key attribute contains the key code for the key that was pressed during a KEY_DOWN event.
+
+---
+
