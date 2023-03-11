@@ -34,6 +34,9 @@ To download Pygame, go to terminal & run `pip3 install pygame`
 
 You may now run a sample Pygame code - Hello World
 
+<img width="391" alt="image" src="https://user-images.githubusercontent.com/102406967/224486567-08d0c392-1b16-42bc-bddf-e63b887ddf7b.png">
+<br>
+
 ```python
 import pygame
 
