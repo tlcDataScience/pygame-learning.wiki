@@ -339,8 +339,8 @@ By the end of this lesson, we have created a basic colour picker. For the differ
 - Changing the color of the screen base on the values of r, g, b through the use of keyboard inputs
 - Saving our favourite colors of the color picker by using Lists in Python
 
-[Raw Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L1/bonus_1.py)
-
+[Raw Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L1/bonus_1.py)  
+[Replit](https://replit.com/@tlcDataScience/ColorPickerV1#main.py)
 
 # Review Questions 
 
