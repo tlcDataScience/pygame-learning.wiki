@@ -6,6 +6,15 @@ The objective of this lesson:
 - Keyboard Inputs
 - Mini Project - Color picker v1
 
+
+# What is Pygame? 
+
+![image](https://user-images.githubusercontent.com/102406967/224467903-60b5212a-678d-4720-a9bc-5e3b19002fa1.png)
+
+Pygame is a computer program that helps people make video games. It's like having a big box of tools that lets you draw pictures, make sounds, and control what happens in your game. With Pygame, you can create your own characters, make them move around the screen, and make them do cool things like jump, shoot, or talk.
+ 
+You can also make the game react when you press keys on your keyboard, move your mouse, or touch the screen. Pygame is a fun way to learn about programming and create your own games that you can share with your friends and family!
+
 # Setting up the Pygame Window
 
 Let's begin with running a sample code using Python pygame. Copy the code below and run it in your Visual Studio Code.
