@@ -1,10 +1,9 @@
 # Objective
 
-- Understanding screens
-- Creating Text Objects in Pygame
-  -- Different sizes
-  -- Different fonts
-  -- Different Position
+- Understanding screens  
+- Creating Text Objects in Pygame  
+  -- Different sizes  
+  -- Different Position  
 - Mini Project - Color picker v2
 
 # Setting up the Pygame Window
@@ -315,8 +314,7 @@ def main():
         test_screen = Screen(w, h)
         WINDOW.blit(test_screen.TextLabel, test_screen.TextRect)
 
-        #pygame.display.update()
-        pygame.display.flip()
+        pygame.display.update()
         clock.tick(60)
 
 if __name__ == "__main__":
@@ -383,8 +381,7 @@ def main():
         test_screen = Screen(w, h)
         WINDOW.blit(test_screen.TextLabel, test_screen.TextRect)
 
-        #pygame.display.update()
-        pygame.display.flip()
+        pygame.display.update()
         clock.tick(60)
 
 if __name__ == "__main__":
