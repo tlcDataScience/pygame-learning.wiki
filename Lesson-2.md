@@ -78,7 +78,6 @@ import pygame
 WINDOW_WIDTH = 400
 WINDOW_HEIGHT = 300
 
-
 class Screen:
     def __init__(self) :
         self.font = pygame.font.Font('freesansbold.ttf', 32)
@@ -118,14 +117,12 @@ if __name__ == "__main__":
 To formally explain what we have created in the sample code is using Object Oriented Programming, we have created a class for the screen. Within the screen class, we are able create a screen object that will load the text onto the window
 
 ```python
-
 class Screen:
     def __init__(self) :
         self.font = pygame.font.Font('freesansbold.ttf', 32)
         self.label = "TEXT"
         self.TextLabel = self.font.render(str(self.label), True, (0,0,0), (255,255,255))
         self.TextRect = self.TextLabel.get_rect(center=(WINDOW_WIDTH//2, WINDOW_HEIGHT//2))
-
 ```
 
 Firstly, to define a new class, we will use `class` as the keyword along with the class name. We will next initialise the class value upon creation `def __init__(self):` which is essentially the attributes of the class. With that you will have
