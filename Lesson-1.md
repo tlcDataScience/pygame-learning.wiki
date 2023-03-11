@@ -397,3 +397,92 @@ d) Pygame.display.set_caption()
 <summary>Answer</summary>
 b) Pygame.display.flip()  
 </details>
+
+---
+Question 6. Which Pygame module is used to handle events?  
+a) Pygame.event  
+b) Pygame.display  
+c) Pygame.sprite  
+d) Pygame.keyboard  
+
+<details>
+<summary>Answer</summary>
+a) Pygame.event 
+</details>
+
+---
+
+Question 7. What does the code 'event.key == pygame.K_a' check for?  
+a) Whether the 'a' key is currently being held down  
+b) Whether the 'a' key has just been pressed down  
+c) Whether the 'a' key has just been released  
+d) Whether any key on the keyboard has been pressed  
+
+<details>
+<summary>Answer</summary>
+b) Whether the 'a' key has just been pressed down  
+</details>
+
+---
+
+Question 8. Which statement is used to handle the 'pygame.K_a' event?  
+a) if event.type == pygame.KEYDOWN:  
+b) if event.key == pygame.KEYDOWN:  
+c) if event.type == pygame.K_a:  
+d) if event.key == pygame.K_a:  
+
+---
+
+Question 9. What value does 'pygame.K_a' represent?  
+a) The ASCII value for the 'a' key  
+b) The scan code for the 'a' key  
+c) The hardware address for the 'a' key  
+d) The Pygame event code for the 'a' key  
+
+<details>
+<summary>Answer</summary>
+b) The scan code for the 'a' key
+</details>
+
+---
+
+Question 10. What does the following Pygame code do?
+
+```python
+# The main game loop
+while True:
+    # Get inputs
+    for event in pygame.event.get():
+        if event.type == pygame.KEYDOWN:
+            ChangeDetected = True
+            if event.key == pygame.K_a:
+                r = 255
+            if event.key == pygame.K_z:
+                r = 0
+            if event.key == pygame.K_s:
+                g = 255
+            if event.key == pygame.K_x:
+                g = 0
+            if event.key == pygame.K_d:
+                b = 255
+            if event.key == pygame.K_c:
+                b = 0
+
+    if ChangeDetected:
+        ChangeDetected = False
+        print(f"(r,g,b) = ({r}, {g}, {b})")
+        BACKGROUND = (r, g, b)
+        # Render elements of the game
+        WINDOW.fill(BACKGROUND)
+        pygame.display.update()
+```
+
+a) It creates a game window and fills it with a black background  
+b) It allows the player to move a sprite on the screen  
+c) It changes the background color of the game window based on keyboard input  
+d) It plays music and sound effects in the game  
+
+<details>
+<summary>Answer</summary>
+c) It changes the background color of the game window based on keyboard input
+</details>
