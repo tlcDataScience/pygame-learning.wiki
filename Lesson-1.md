@@ -398,13 +398,13 @@ a) A tuple containing RGB values
 
 Question 5. Which Pygame function is used to update the contents of a Pygame window?  
 a) Pygame.display.update()  
-b) Pygame.display.flip()  
+b) Pygame.display.refresh()  
 c) Pygame.display.set_mode()  
 d) Pygame.display.set_caption()  
 
 <details>
 <summary>Answer</summary>
-b) Pygame.display.flip()  
+a) Pygame.display.update() 
 </details>
 
 ---
