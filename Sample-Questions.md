@@ -5,7 +5,11 @@ b) A software suite used for database management
 c) A library for creating games using Python  
 d) An operating system used for game development  
 
-Answer: c) A library for creating games using Python
+<details>
+<summary>Answer</summary>
+c) A library for creating games using Python
+</details>
+
 
 ---
 
@@ -15,7 +19,10 @@ b) Creating a virtual environment
 c) Planning the game logic and design  
 d) Creating a Python file  
 
-Answer: a) Installing Pygame
+<details>
+<summary>Answer</summary>
+a) Installing Pygame
+</details>
 
 ---
 
@@ -25,7 +32,10 @@ b) pygame.init()
 c) pygame.start()  
 d) pygame.begin()  
 
-Answer: b) pygame.init()
+<details>
+<summary>Answer</summary>
+b) pygame.init()
+</details>
 
 ---
 
@@ -34,8 +44,11 @@ a) pygame.display.load_image()
 b) pygame.image.load()  
 c) pygame.load_image()  
 d) pygame.display.load() 
- 
-Answer: b) pygame.image.load() 
+
+<details>
+<summary>Answer</summary>
+b) pygame.image.load()
+</details>
 
 --- 
 
@@ -45,7 +58,10 @@ b) pygame.display.create_window()
 c) pygame.display.set_mode()  
 d) pygame.set_window()
 
-Answer: c) pygame.display.set_mode()
+<details>
+<summary>Answer</summary>
+c) pygame.display.set_mode()
+</details>
 
 ---
 
@@ -53,9 +69,12 @@ What is the function used to draw a rectangle in Pygame?
 a) pygame.draw.circle()  
 b) pygame.draw.polygon()  
 c) pygame.draw.line()  
-d) pygame.draw.rect()  
+d) pygame.draw.rect() 
 
-Answer: d) pygame.draw.rect()  
+<details>
+<summary>Answer</summary>
+d) pygame.draw.rect()  
+</details> 
 
 ---
 
@@ -64,18 +83,13 @@ a) pygame.QUIT
 b) pygame.KEYDOWN  
 c) pygame.MOUSEBUTTONDOWN  
 d) pygame.MOUSEBUTTONUP
-  
-Answer: a) pygame.QUIT
+
+<details>
+<summary>Answer</summary>
+a) pygame.QUIT
+</details> 
 
 ---  
-
-What is the function used to play a sound in Pygame?  
-a) pygame.sound.play()  
-b) pygame.mixer.play()  
-c) pygame.audio.play()  
-d) pygame.play_sound()  
-
-Answer: b) pygame.mixer.play()  
 
 What is the purpose of the Pygame clock?  
 a) To keep track of time in the game  
@@ -83,7 +97,11 @@ b) To control the frame rate of the game
 c) To update the display  
 d) To handle user input  
 
-Answer: b) To control the frame rate of the game  
+
+<details>
+<summary>Answer</summary>
+b) To control the frame rate of the game  
+</details> 
 
 ---
 
@@ -93,7 +111,10 @@ b) pygame.display.update()
 c) pygame.display.refresh()  
 d) pygame.refresh_display()  
 
-Answer: b) pygame.display.update()  
+<details>
+<summary>Answer</summary>
+b) pygame.display.update()  
+</details> 
 
 ---
 
@@ -103,6 +124,9 @@ b) Adding sound effects and music
 c) Creating a setup file for distribution  
 d) Documenting the project  
 
-Answer: a) Testing and debugging  
+<details>
+<summary>Answer</summary>
+a) Testing and debugging   
+</details> 
 
 ---
