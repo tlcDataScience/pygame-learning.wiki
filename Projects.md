@@ -11,3 +11,5 @@ This is Projects Wiki Page
 | Project Name |
 | --- |
 |[Hangman](https://replit.com/@tlcDataScience/SpeedTyping#main.py)|
+|[SpeedTyping](https://replit.com/@tlcDataScience/SpeedTyping#main.py)|
+|[MemoryRecall](https://replit.com/@tlcDataScience/MemoryRecall)|
