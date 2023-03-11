@@ -32,7 +32,7 @@ To download Pygame, go to terminal & run `pip3 install pygame`
 
 # Sample Pygame
 
-You may now run a sample Pygame code - Bouncing Red Ball
+You may now run a sample Pygame code - Hello World
 
 ```python
 import pygame
