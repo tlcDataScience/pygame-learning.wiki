@@ -2,9 +2,14 @@
 ## Create an account
 - https://replit.com/
 
+<img width="1400" alt="image" src="https://user-images.githubusercontent.com/102406967/224486180-dbe1e2ac-51c1-4348-ad51-9512d24b7b89.png">
+
 ## Create a new replit
 - Create new replit
 - Use a pygame template 
+
+<img width="1400" alt="image" src="https://user-images.githubusercontent.com/102406967/224486112-bf79eabf-4061-4226-8889-5ff8be9a24b2.png">
+
 
 # Local Setup
 ## Setting up
