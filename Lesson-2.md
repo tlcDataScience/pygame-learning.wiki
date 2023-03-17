@@ -1,9 +1,11 @@
 # Objective
 
-- Understanding screens  
-- Creating Text Objects in Pygame  
-  -- Different sizes  
-  -- Different Position  
+- Handling keyboard inputs
+- Understanding Pygame events
+- Creating Text Objects in Pygame
+  - Different sizes
+  - Different fonts
+  - Different position
 - Mini Project - Color picker v2
 
 # Setting up the Pygame Window
