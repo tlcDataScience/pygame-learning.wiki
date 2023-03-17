@@ -26,13 +26,14 @@ Welcome to the pygame-learning wiki!
 
 # Pygame Learning Outline
 
-## Lesson 1
+## Lesson 1 - Pygame Basics and Keyboard Inputs
 
 The objective of this lesson:
 
-- Pygame Basics
-- Keyboard Inputs
-- Mini Project - Color picker v1
+- Introduction to Pygame and its features
+- Pygame setup and creating a window
+- Handling keyboard inputs with Pygame
+- Mini Project: Color Picker v1
 
 ## Lesson 2
 
