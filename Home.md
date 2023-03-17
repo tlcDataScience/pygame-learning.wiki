@@ -24,78 +24,91 @@ Welcome to the pygame-learning wiki!
 
 # Content
 
-**Lesson 1**
+# Pygame Learning Outline
+
+## Lesson 1
 
 The objective of this lesson:
+
 - Pygame Basics
 - Keyboard Inputs
 - Mini Project - Color picker v1
 
-
-**Lesson 2**
+## Lesson 2
 
 The objective of this lesson:
+
 - Understanding screens
 - Creating Text Objects in Pygame
--- Different sizes
--- Different fonts 
--- Different Position
-- Mini Project - Color picker v2 
+  - Different sizes
+  - Different fonts
+  - Different position
+- Mini Project - Color picker v2
 
-**Lesson 3**
+## Lesson 3 - Project
 
 The objective of this lesson:
+
 - Development Strategy:
-- Digital Scoreboard v1 - only text
-- Digital Scoreboard v2 - with color themes (bonus)
+  - Digital Scoreboard v1 - only text
+  - Digital Scoreboard v2 - with color themes (bonus)
 
-**Lesson 4**
+## Lesson 4
 
 The objective of this lesson:
+
 - Drawing Objects in Pygame
 - Making a picture
 - Moving Drawn Objects (Keyboard inputs)
 
-**Lesson 5**
+## Lesson 5
 
 The objective of this lesson:
-- Drawing Objects in Pygame (II) + Text (Concurrently)
-- Moving Drawn Objects (Dynamic bounce)
 
-**Lesson 6**
+- Draw multiple objects in Pygame while also displaying text on the screen.
+- Implement dynamic bouncing of the drawn objects based on user input or pre-defined parameters.
+
+## Lesson 6 - Project
 
 The objective of this lesson:
+
 - Development Plan
 - Digital Scoreboard + Bar
 
-**Lesson 7**
+## Lesson 7
 
 The objective of this lesson:
+
 - Inserting Images
 
-**Lesson 8**
+## Lesson 8
 
 The objective of this lesson:
-- Transition of states 
 
-**Lesson 9**
+- Transition of states
+
+## Lesson 9 - Project
 
 The objective of this lesson:
+
 - Development Plan
 - Digital Scoreboard + Image + Transition
 
-**Lesson 10**
+## Lesson 10
 
 The objective of this lesson:
+
 - Creating a countdown
 
-**Lesson 11**
+## Lesson 11
 
 The objective of this lesson:
+
 - Text box Input
 
-**Lesson 12**
+## Lesson 12 - Project
 
 The objective of this lesson:
+
 - Development Plan
 - Countdown Transition
