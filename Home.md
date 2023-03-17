@@ -35,7 +35,7 @@ The objective of this lesson:
 - Handling keyboard inputs with Pygame
 - Mini Project: Color Picker v1
 
-## Lesson 2
+## Lesson 2 -  Pygame Input and Text
 
 The objective of this lesson:
 
