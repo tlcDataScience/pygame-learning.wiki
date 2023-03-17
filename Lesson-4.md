@@ -539,3 +539,73 @@ if __name__ == "__main__":
 ```
 
 # Digital Scoreboard v3 - making better themes with shapes (Bonus)
+
+# Review Questions 
+
+Question 1:
+Which Pygame function can be used to manage moving objects in Pygame?  
+a) pygame.animate()  
+b) pygame.move()  
+c) pygame.sprite()  
+d) pygame.draw()  
+
+<details>
+<summary>Answer</summary>
+Answer: b) pygame.move()
+</details>
+
+---
+
+Question 2:
+What is collision detection in Pygame?  
+a) Checking whether two objects have collided  
+b) Determining the movement speed of an object  
+c) Creating an image in Pygame  
+d) Creating animation in Pygame  
+
+<details>
+<summary>Answer</summary>
+Answer: a) Checking whether two objects have collided
+</details>
+
+---
+
+Question 3:
+Which Pygame module is used for displaying and managing images?  
+a) pygame.image  
+b) pygame.sprite  
+c) pygame.display  
+d) pygame.draw  
+
+<details>
+<summary>Answer</summary>
+Answer: a) pygame.image
+</details>
+
+---
+
+Question 4:
+What is an animation in Pygame?  
+a) A still image displayed on the screen  
+b) A series of still images displayed in a sequence  
+c) A moving image on the screen  
+d) A sound effect played in the game  
+
+<details>
+<summary>Answer</summary>
+Answer: b) A series of still images displayed in a sequence
+</details>
+
+---
+
+Question 5:
+How can you create animation in Pygame?  
+a) By creating a single still image and displaying it repeatedly  
+b) By using Pygame's built-in animation function  
+c) By creating a series of still images and displaying them in a sequence  
+d) By using Pygame's built-in collision detection function  
+
+<details>
+<summary>Answer</summary>
+Answer: c) By creating a series of still images and displaying them in a sequence
+</details>
