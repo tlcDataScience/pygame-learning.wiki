@@ -378,20 +378,7 @@ d) Both a and b
 
 ---
 
-Question 3. Which Pygame function is used to set the background color of a Pygame window?  
-a) Pygame.display.set_caption()  
-b) Pygame.display.set_background()  
-c) Pygame.Surface.fill()  
-d) Pygame.Surface.set_color()  
-
-<details>
-<summary>Answer</summary>
-c) Pygame.Surface.fill()  
-</details>
-
----
-
-Question 4. Which argument is used to set the background color of a Pygame window?  
+Question 3. Which argument is used to set the background color of a Pygame window?  
 a) A tuple containing RGB values  
 b) A single integer representing the RGB value  
 c) A string representing the color name  
@@ -403,20 +390,7 @@ a) A tuple containing RGB values
 </details>
 
 ---
-
-Question 5. Which Pygame function is used to update the contents of a Pygame window?  
-a) Pygame.display.update()  
-b) Pygame.display.refresh()  
-c) Pygame.display.set_mode()  
-d) Pygame.display.set_caption()  
-
-<details>
-<summary>Answer</summary>
-a) Pygame.display.update() 
-</details>
-
----
-Question 6. Which Pygame module is used to handle events?  
+Question 4. Which Pygame module is used to handle events?  
 a) Pygame.event  
 b) Pygame.display  
 c) Pygame.sprite  
@@ -427,43 +401,7 @@ d) Pygame.keyboard
 a) Pygame.event 
 </details>
 
----
-
-Question 7. What does the code 'event.key == pygame.K_a' check for?  
-a) Whether the 'a' key is currently being held down  
-b) Whether the 'a' key has just been pressed down  
-c) Whether the 'a' key has just been released  
-d) Whether any key on the keyboard has been pressed  
-
-<details>
-<summary>Answer</summary>
-b) Whether the 'a' key has just been pressed down  
-</details>
-
----
-
-Question 8. Which statement is used to handle the 'pygame.K_a' event?  
-a) if event.type == pygame.KEYDOWN:  
-b) if event.key == pygame.KEYDOWN:  
-c) if event.type == pygame.K_a:  
-d) if event.key == pygame.K_a:  
-
----
-
-Question 9. What value does 'pygame.K_a' represent?  
-a) The ASCII value for the 'a' key  
-b) The scan code for the 'a' key  
-c) The hardware address for the 'a' key  
-d) The Pygame event code for the 'a' key  
-
-<details>
-<summary>Answer</summary>
-b) The scan code for the 'a' key
-</details>
-
----
-
-Question 10. What does the following Pygame code do?
+Question 5. What does the following Pygame code do?
 
 ```python
 # The main game loop
