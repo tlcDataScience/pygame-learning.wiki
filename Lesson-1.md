@@ -401,6 +401,8 @@ d) Pygame.keyboard
 a) Pygame.event 
 </details>
 
+___
+
 Question 5. What does the following Pygame code do?
 
 ```python
