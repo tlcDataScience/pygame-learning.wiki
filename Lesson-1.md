@@ -2,10 +2,10 @@
 
 The objective of this lesson:
 
-- Pygame Basics
-- Keyboard Inputs
-- Mini Project - Color picker v1
-
+- Introduction to Pygame and its features
+- Pygame setup and creating a window
+- Handling keyboard inputs with Pygame
+- Mini Project: Color Picker v1
 
 # What is Pygame? 
 
@@ -14,6 +14,14 @@ The objective of this lesson:
 Pygame is a computer program that helps people make video games. It's like having a big box of tools that lets you draw pictures, make sounds, and control what happens in your game. With Pygame, you can create your own characters, make them move around the screen, and make them do cool things like jump, shoot, or talk.
  
 You can also make the game react when you press keys on your keyboard, move your mouse, or touch the screen. Pygame is a fun way to learn about programming and create your own games that you can share with your friends and family!
+
+# What about Pygame Features?
+
+Pygame comes with a variety of features that make it an excellent choice for game development, including its support for handling graphics, sound, input devices, and network communications. The library provides a set of intuitive functions for creating and manipulating images, playing sounds and music, handling keyboard and mouse events, and connecting to other devices over a network.
+
+One of the key advantages of using Pygame is its ability to integrate with other Python libraries and tools, such as NumPy and SciPy, which allow developers to implement advanced algorithms for data analysis and visualization. Pygame also supports several game development frameworks, such as PyOpenGL and Pyglet, which can be used to create more complex 3D games.
+
+Overall, Pygame is an excellent tool for developing 2D games and multimedia applications in Python, and its user-friendly interface and broad range of features make it an attractive option for both novice and experienced developers.
 
 # Setting up the Pygame Window
 
