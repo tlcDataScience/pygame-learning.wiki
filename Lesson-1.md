@@ -15,7 +15,7 @@ Pygame is a computer program that helps people make video games. It's like havin
  
 You can also make the game react when you press keys on your keyboard, move your mouse, or touch the screen. Pygame is a fun way to learn about programming and create your own games that you can share with your friends and family!
 
-# What about Pygame Features?
+# What are Pygame Features?
 
 Pygame comes with a variety of features that make it an excellent choice for game development, including its support for handling graphics, sound, input devices, and network communications. The library provides a set of intuitive functions for creating and manipulating images, playing sounds and music, handling keyboard and mouse events, and connecting to other devices over a network.
 
