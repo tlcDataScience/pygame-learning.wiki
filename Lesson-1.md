@@ -136,7 +136,7 @@ while True :
 
 # Changing Screen Colour
 
-The background colour of the screen is white is (255, 255, 255). Try following the table and changing the values of the table to see what other colours can be created.
+The screen's background color is currently set to white, which is represented by the RGB values (255, 255, 255). You can experiment with different colors by adjusting the values in the table below.
 
 | BACKGROUND      | Colour |
 | --------------- | ------ |
@@ -200,7 +200,7 @@ We can enhance our code by introducing the following. This is allow pygame to de
             b = 0
 ```
 
-We can use keyboard controls to change the values of the color of the screen. In the code below, we use variables to define the specific values of the screen r, g, b. Based on the respective keyboard inputs, we will toggle between 0 and 255 for the values of r, g, b. These values are then passed to `BACKGROUND` which holds the background color. `WINDOW.fill(BACKGROUND)` & `pygame.display.update()` then updates the screen to the next colour.
+We can adjust the color of the screen by using keyboard controls. In the code below, we've defined variables for the red (r), green (g), and blue (b) values of the screen color. Depending on the keyboard inputs we receive, we will switch between setting these values to either 0 or 255. We then pass these values to a variable called BACKGROUND, which holds the background color. Finally, we use WINDOW.fill(BACKGROUND) and pygame.display.update() to update the screen to the new color.
 
 ```python
 import pygame
