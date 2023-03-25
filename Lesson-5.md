@@ -1,10 +1,25 @@
-![work-in-progress](https://user-images.githubusercontent.com/102406967/212457679-6a8ce99d-0ffc-45a1-a368-c25cfefdd94c.png)
 # Objective
 - Drawing Objects in Pygame + Text (Concurrently)
 - Dynamic moving of Drawn Objects in Pygame (Dynamic bounce)
 - Creating an interactive bar in Pygame
 
 # Dynamic Bounce
+
+This is a simple pygame script that creates a circle and moves it around the window. The circle changes color when the "x" key is pressed.
+
+The script first imports the necessary libraries: random and pygame. It then sets up some constants for the window size and colors.
+
+In the main function, the script initializes pygame, sets up the window with a white background, and sets up some variables for the circle's position and movement. The script then enters a game loop that will run until the user quits the game by pressing the "q" key.
+
+Inside the game loop, the script checks for inputs from the user. If the "q" key is pressed, the run variable is set to False and the game loop will end. If the "x" key is pressed, the circle's color is changed to a random selection from the available colors.
+
+The script then checks if the circle has hit the edge of the window. If it has, the direction of movement is reversed. The circle's position is then updated based on its movement speed.
+
+Finally, the script draws the circle on the window and updates the display. The game loop runs at 60 frames per second, as set by the clock.tick(60) statement.
+
+Overall, this script is a simple example of using pygame to create graphics and handle user input.
+
+## Sample Code 
 ```python
 
 # Creating shapes
@@ -71,8 +86,7 @@ def main():
 
 if __name__ == "__main__":
     main()
-
- ```
+```
 # Color change?
 ```python
 
