@@ -2,9 +2,6 @@ Welcome to the pygame-learning wiki!
 
 ![image](https://user-images.githubusercontent.com/102406967/224468993-69c951e6-95c1-4263-b28e-2c31db6609e9.png)
 
-<br>
-<br>
-
 # Scope of learning
 
 **Pre-requirement:** IF ELSE, WHILE LOOP
@@ -14,102 +11,97 @@ Welcome to the pygame-learning wiki!
 **Duration:** Minimum 12 Lessons (1.5 hour per lesson)
 
 # Learning guidelines
-- Most of the code from the pygame can easily be reference/copied from this learning guide
-- Instructors should focus on explaining the concepts & getting students to understand how to create a simple pygame step-by-step, rather than to have a big bang approach
+
+This learning guide offers ample reference material and readily available pygame code to facilitate your learning. We focus on building your understanding by explaining concepts and guiding you step-by-step in creating a basic pygame. We encourage a comprehensive approach to learning rather than simply striving for the final product.
 
 # Style of learning
-- Mixture of mini-projects & projects to allow students to explore & learn
-- Instead of focusing on the final code itself, think about how else can we improve it? Code provided are meant as a guideline. If students propose a better solution, explore that too.
 
-
-# Content
+We utilize a combination of mini-projects and projects to enable students to delve into and grasp the concepts effectively. Rather than solely concentrating on the final code outcome, we encourage students to contemplate how they can enhance it further. The codes given serve as a reference, but we also welcome exploring alternative solutions proposed by the students.
 
 # Pygame Learning Outline
 
-## Lesson 1 - Pygame Basics and Keyboard Inputs
+| Lesson | Topic                             | Review Questions Available |
+| :----- | :-------------------------------- | :------------------------- |
+| 1      | Pygame Basics and Keyboard Inputs | Yes                        |
+| 2      | Pygame Input and Text             | Yes                        |
+| 3      | Project                           | No                         |
+| 4      | Pygame Draw                       | Yes                        |
+| 5      | Pygame Images                     | Yes                        |
+| 6      | Project                           | No                         |
+| 7      | Creating Interactive Objects      | Yes                        |
+| 8      | Creating Transition States        | Yes                        |
+| 9      | Project                           | No                         |
+| 10     | Creating Menu Navigation          | Yes                        |
+| 11     | Creating Timer Screen             | Yes                        |
+| 12     | Project                           | No                         |
 
-The objective of this lesson:
+---
+
+## Lesson 1 - Pygame Basics and Keyboard Inputs
 
 - Introduction to Pygame and its features
 - Pygame setup and creating a window
 - Handling keyboard inputs with Pygame
 - Mini Project: Color Picker v1
 
-## Lesson 2 -  Pygame Input and Text
-
-The objective of this lesson:
+## Lesson 2 - Pygame Input and Text
 
 - Understanding screens
 - Creating Text Objects in Pygame
   - Different sizes
   - Different fonts
   - Different position
-- Mini Project - Color picker v2
+- Mini Project: Color picker v2
 
 ## Lesson 3 - Project
-
-The objective of this lesson:
 
 - Development Strategy:
   - Digital Scoreboard v1 - only text
   - Digital Scoreboard v2 - with color themes (bonus)
 
-## Lesson 4
-
-The objective of this lesson:
+## Lesson 4 - Pygame Draw
 
 - Drawing Objects in Pygame
 - Making a picture
-- Moving Drawn Objects (Keyboard inputs)
+- Mini Project: Moving Drawn Objects (Keyboard inputs)
 
-## Lesson 5
+## Lesson 5 - Pygame Images
 
-The objective of this lesson:
-
-- Draw multiple objects in Pygame while also displaying text on the screen.
-- Implement dynamic bouncing of the drawn objects based on user input or pre-defined parameters.
+- Inserting Images
+- Mini Project: Pasting Objects (Keyboard inputs)
 
 ## Lesson 6 - Project
-
-The objective of this lesson:
 
 - Development Plan
 - Digital Scoreboard + Bar
 
-## Lesson 7
+## Lesson 7 - Pygame Interactive Objects
 
-The objective of this lesson:
+- Draw multiple objects in Pygame while also displaying text on the screen.
+- Implement dynamic bouncing of the drawn objects based on user input or pre-defined parameters.
+- Mini Project: Bouncing Ball
 
-- Inserting Images
-
-## Lesson 8
-
-The objective of this lesson:
+## Lesson 8 - Creating Transition States
 
 - Transition of states
+- Mini Project:
 
 ## Lesson 9 - Project
-
-The objective of this lesson:
 
 - Development Plan
 - Digital Scoreboard + Image + Transition
 
-## Lesson 10
-
-The objective of this lesson:
-
-- Creating a countdown
-
-## Lesson 11
-
-The objective of this lesson:
+## Lesson 10 - Creating Menu Navigation
 
 - Text box Input
+- Mini Project:
+
+## Lesson 11 - Creating Timer Screen
+
+- Creating a countdown
+- Mini Project:
 
 ## Lesson 12 - Project
-
-The objective of this lesson:
 
 - Development Plan
 - Countdown Transition
