@@ -1,17 +1,31 @@
-# Objective
+# Table of contents
+
+| Content              | Remark |
+| -------------------- | ------ |
+| 1. Objective         | ---    |
+| 2. User Requirements | ---    |
+| 3. Development Guide | ---    |
+| 4. Enhancement       | ---    |
+
+# 1. Objective
+
 - Development Strategy
 - Countdown Transition
 
-# Digital Countdown 
+# 2. User Requirements
+
 A digital countdown is a timer that displays the amount of time left until an event or deadline. It is often used in a variety of settings, such as in sporting events, academic exams, or in cooking and baking to ensure that food is cooked for the appropriate amount of time. A digital countdown can also be used as a visual aid to keep track of time and to create a sense of urgency. With the help of technology, digital countdowns can be easily created and customized to suit different needs and applications. They can be displayed on a variety of devices, including smartphones, computers, and specialized timers, making them a versatile and useful tool in many different contexts.
 
-## Screen
+# 3. Development Guide
+
+## 3.1 Screen
 
 The screen for the digital countdown should display the remaining time in a clear and easy-to-read format. Here's an example of how the screen could look like.
 
 The top of the screen could display a title such as "COUNTDOWN TIMER". The remaining time could be displayed in the center of the screen using a large font size with leading zeros for minutes and seconds. The background color of the screen could be black to provide high contrast against the white text, and the font color could be white for maximum visibility. Depending on the enhancements made to the project, additional elements such as progress bars or animations could be added to the screen.
 
-## Behaviour
+## 3.2 Behaviour
+
 The expected behavior of the digital countdown code is to display a countdown timer on the screen, starting from a predetermined time and counting down to zero. The time is displayed in minutes and seconds format with leading zeros, i.e. "05:30" for five minutes and thirty seconds.
 
 The program initializes the Pygame module and sets up a full-screen window with a caption of "Countdown". It defines the colors black and white and sets up a font to be used for rendering text. The starting time is defined in seconds, and the countdown start time is set using the time module.
@@ -20,11 +34,13 @@ The program then enters a main game loop, where it calculates the elapsed time s
 
 During the countdown, the program updates the display every second, by filling the screen with black, rendering the remaining time text using the previously defined font, centering it on the screen, and blitting it onto the window. Finally, the program pauses for one second using the time module.
 
-# Sample Code written without using Classes
+## 3.3 Timer
+
+### 3.3.1 Sample Code written without using Classes
 
 https://replit.com/@tlcDataScience/DigitalCountdown#main.py
 
-## Explanation
+### 3.3.2 Explanation
 
 Sure, here are some instructions to create the digital countdown using Pygame:
 
@@ -67,7 +83,7 @@ start_time = time.time()
 ```
 
 6. Create the main game loop: To run the countdown timer, you will need to create a main game loop that will update the display and pause for one second in each iteration. The loop should continue until the time_left variable becomes zero or negative.
-python
+   python
 
 ```python
 running = True
@@ -95,8 +111,7 @@ window.blit(text, text_rect)
 pygame.display.update()
 ```
 
-# Enhancement
-
+# 4. Enhancement
 
 There are several enhancements that could be made to this project to improve its functionality and user experience. Using Classes & creating new screen, you're to enhance the existing code.
 
