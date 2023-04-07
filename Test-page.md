@@ -435,6 +435,84 @@ Explanation: OOP allows for a more organized and modular approach to building ga
 
 ---
 
+## Question 2
+
+Which Pygame module is used for rendering text objects?
+
+<ol type="a">
+  <li>pygame.text</li>
+  <li>pygame.font</li>
+  <li>pygame.display</li>
+  <li>pygame.event</li>
+</ol>
+
+<details>
+  <summary>Answer</summary>
+  b. pygame.font
+  
+  Explanation: The pygame.font module provides functions for rendering text objects in Pygame.
+</details>
+
+---
+
+## Question 3
+
+How can you change the font size of a text object in Pygame?
+
+<ol type="a">
+  <li>Using the set_size() function</li>
+  <li>Using the set_bold() function</li>
+  <li>Using the set_italic() function</li>
+  <li>Using the set_height() function</li>
+</ol>
+
+<details>
+  <summary>Answer</summary>
+  d. Using the set_height() function
+  
+  Explanation: The set_height() function can be used to set the font size of a text object in Pygame.
+</details>
+
+---
+
+## Question 4
+
+How can you set the position of a text object in Pygame?
+
+<ol type="a">
+  <li>Using the set_position() function</li>
+  <li>Using the set_rect() function</li>
+  <li>Using the set_anchor() function</li>
+  <li>Using the set_xy() function</li>
+</ol>
+
+<details>
+  <summary>Answer</summary>
+  b. Using the set_rect() function
+  
+  Explanation: The set_rect() function can be used to set the position of a text object in Pygame.
+</details>
+
+---
+
+## Question 5
+
+Which Pygame function is used to create a new window?
+
+<ol type="a">
+  <li>Pygame.create_window()</li>
+  <li>Pygame.create_surface()</li>
+  <li>Pygame.display.set_mode()</li>
+  <li>Pygame.display.create_window()</li>
+</ol>
+
+<details>
+<summary>Answer</summary>
+c. Pygame.display.set_mode()
+</details>
+
+---
+
 # 5. Mini Project - Color Picker v2
 
 Great job! Let's make some improvements to our color picker.
