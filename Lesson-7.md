@@ -1,10 +1,65 @@
-The objective of this lesson:
+# Table of contents
+
+| Content             | Remark                 |
+| ------------------- | ---------------------- |
+| 1. Objective        | ---                    |
+| 2. Recap            | ---                    |
+| 3. Lesson           | ---                    |
+| 4. Review Questions | To check understanding |
+| 5. Mini Project     | Bonus Task             |
+
+# 1. Objective
 
 - Inserting Images
 
-# Opening an Image in Pygame
+## 2. Recap on Pygame Basics
 
-## Sample Code
+Let's begin by running a sample code using Python pygame in the previous lessons focusing on keyboard input
+
+## 2.1 Creating Pygame Window & Background Color
+
+### Sample Code
+
+```python
+import pygame
+
+pygame.init()
+
+# Colours
+BACKGROUND = (255, 255, 255)
+
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+
+# The main game loop
+while True :
+    # Get inputs
+    for event in pygame.event.get() :
+      pass
+
+    # Render elements of the game
+    WINDOW.fill(BACKGROUND)
+    pygame.display.update()
+```
+
+## 2.2 Mini Refresher
+
+Here are some questions
+
+- Explain what Pygame is?
+- What benefits are there in using variables instead of hardcoding values when working with Pygame?
+- How to add keybaord inputs?
+- How do you change the dimensions of the window in the previous code?
+- How do you change the background color?
+
+# 3. Lesson
+
+## 3.1 Opening an Image in Pygame
+
+### Sample Code
 
 ```python
 import pygame
@@ -48,7 +103,7 @@ while running:
 pygame.quit()
 ```
 
-## Explanation
+### Explanation
 
 `import pygame`
 
@@ -88,9 +143,9 @@ while running:`
 
 This line initializes a boolean variable `running` as `True` and starts a while loop that will run as long as `running` is `True`.
 
-# Inserting image in Pygame
+## 3.2 Inserting image in Pygame
 
-## Python Code
+### Sample Code
 
 ```python
 # Adding Images
@@ -140,7 +195,7 @@ if __name__ == "__main__":
     main()
 ```
 
-## Explanation
+### Explanation
 
 This code imports the Pygame library, sets up the game window, loads the image to display, scales the image to the desired size, defines the position of the image, and displays the image on the screen. It then runs the game loop, which updates the display and waits for the user to close the window.
 
@@ -204,9 +259,9 @@ This code imports the Pygame library, sets up the game window, loads the image t
 
 With these steps, you should be able to add an image to your Pygame window.
 
-# Controlling the position of image
+## 3.3 Controlling the position of image
 
-## Sample Code
+### Sample Code
 
 ```python
 # Importing the library
@@ -304,16 +359,95 @@ Inside the game loop, the code handles events using pygame.event.get(). If the q
 23. Set the clock to tick at 60 frames per second using `clock.tick(60)`.
 24. Call the main() function to run the game loop.
 
-# Controlling the size of image
+# 4. Review Question
 
-# Moving the images
+## Question 1
 
-# Pasting images
+What does pygame.image.load() function do?
 
-# Toggling between different images
+<ol type="a">
+<li>Loads an image from a file into a Pygame Surface
+<li>Saves an image to a file from a Pygame Surface
+<li>Creates a new empty Pygame Surface
+<li>Deletes an existing Pygame Surface
+</ol>
+<details>
+  <summary>Answer</summary>
+  A) Loads an image from a file into a Pygame Surface
+Explanation: The pygame.image.load() function is used to load an image from a file into a Pygame Surface object.
+  </details>
+---
 
-# Mini-Project
+## Question 2
 
-```
+What is a Surface object in Pygame?
 
-```
+<ol type="a">
+<li>A window that displays the game
+<li>A container for images in Pygame
+<li>A type of sprite in Pygame
+<li>A module that handles sound in Pygame
+</ol>
+
+<details>
+  <summary>Answer</summary>
+  B) A container for images in Pygame
+Explanation: A Surface object in Pygame is a container for images. It provides methods for drawing and manipulating images.
+  </details>
+---
+
+## Question 3
+
+What is the purpose of the Pygame function pygame.quit()?
+
+<ol type="a">
+<li>Closes the Pygame library and quits the game.
+<li>Pauses the game until a key is pressed.
+<li>Restarts the game from the beginning.
+<li>Saves the game state to a file.
+</ol>
+<details>
+  <summary>Answer</summary>
+  A) Closes the Pygame library and quits the game.
+Explanation: The pygame.quit() function is used for closing the Pygame library and quitting the game. It should be called at the end of the game loop to properly shut down the Pygame library and free up system resources.
+  </details>
+---
+
+## Question 4
+
+What is the difference between a Pygame Surface and a Pygame Rect?
+
+<ol type="a">
+<li>A Surface is a container for images, while a Rect is a graphical element that can be animated and moved on a Surface.
+<li>A Surface is a type of sprite that can be animated and moved, while a Rect is a container for images.
+<li>A Surface is a module that handles sound in Pygame, while a Rect is a module that handles images.
+<li>A Rect is an object that defines a rectangular area on a Surface.
+</ol>
+
+<details>
+  <summary>Answer</summary>D) A Rect is an object that defines a rectangular area on a Surface.
+Explanation: A Pygame Rect object is an object that defines a rectangular area on a Surface. It is used for specifying the position and size of images and sprites on a Surface. A Surface is a container for images, and does not have the same positioning and sizing capabilities as a Rect.
+  </details>
+---
+
+## Question 5
+
+What is the Pygame function pygame.display.set_mode() used for?
+
+<ol type="a">
+<li>Creating a game window for display.
+<li>Creating a new Pygame Surface object.
+<li>Loading an image from a file into a Pygame Surface object.
+<li>Playing a sound effect or music.
+</ol>
+
+<details>
+  <summary>Answer</summary> A) Creating a game window for display.
+Explanation: The pygame.display.set_mode() function is used for creating a game window for display. It takes a tuple as an argument that specifies the size of the window and returns a Surface object that represents the game window.
+  </details>
+
+# 5. Mini Project - Toggling between different images
+
+Enhance the code above by trying the following;
+
+- Toggling between different images
