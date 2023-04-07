@@ -143,3 +143,103 @@ while running:
 ```python
 pygame.quit()
 ```
+
+# 4. Review Questions
+
+## Question 1
+
+Which Pygame module is used to create text input in Pygame?
+
+<ol type="a">
+<li>pygame.input
+<li>pygame.keyboard
+<li>pygame.text
+<li>pygame.font
+</ol>
+
+<details>
+  <summary>Answer</summary> D) pygame.font
+
+Explanation: The pygame.font module is used to create and manipulate fonts in Pygame, including rendering text to surfaces.
+
+</details>
+
+---
+
+## Question 2
+
+What is the purpose of the pygame.Rect class in Pygame text input?
+
+<ol type="a">
+<li>To represent the position and size of the text input box
+<li>To hold the text input value
+<li>To handle user input events
+<li>None of the above
+</ol>
+
+<details>
+  <summary>Answer</summary> A) To represent the position and size of the text input box
+
+Explanation: The pygame.Rect class in Pygame is used to represent a rectangular area, including its position and size. It is often used in Pygame text input to define the position and size of the text input box on the screen.
+
+</details>
+
+---
+
+## Question 3
+
+How is user input handled in Pygame text input?
+
+<ol type="a">
+<li>Using the pygame.event.get() function to get user input events
+<li>Using the pygame.keyboard.get_pressed() function to get the current keyboard state
+<li>Using the pygame.text module to parse user input events
+<li>Using the pygame.mouse.get_pos() function to get the current mouse position
+</ol>
+
+<details>
+  <summary>Answer</summary> A) Using the pygame.event.get() function to get user input events
+
+Explanation: In Pygame text input, user input is typically handled using the pygame.event.get() function to get all the events that have occurred since the last loop iteration. This allows the program to detect and respond to user input events, such as key presses or mouse clicks.
+
+</details>
+
+---
+
+## Question 4
+
+What is the purpose of the unicode attribute of a Pygame event?
+
+<ol type="a">
+<li>To store the current state of the keyboard
+<li>To represent the current mouse position
+<li>To hold the user input character for keyboard events
+<li>None of the above
+</ol>
+
+<details>
+  <summary>Answer</summary> C) To hold the user input character for keyboard events
+
+Explanation: The unicode attribute of a Pygame event is used to hold the Unicode value of a character for keyboard events. This allows the program to capture and process the user's input text.
+
+</details>
+
+---
+
+## Question 5
+
+How can the Pygame font be customized in Pygame text input?
+
+<ol type="a">
+<li>By changing the size of the text input box
+<li>By changing the font style and size
+<li>By changing the font color
+<li>By changing the font type
+</ol>
+
+<details>
+  <summary>Answer</summary> B) By changing the font style and size
+
+Explanation: The Pygame font can be customized in Pygame text input by changing the font style and size using the pygame.font.Font() function. This allows the program to display the input text in different styles and sizes.
+
+# 5. Mini Project - Creating a login page
