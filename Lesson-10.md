@@ -410,6 +410,8 @@ How is the remaining time on the Pygame timer calculated?
   <summary>Answer</summary> a) By subtracting the current time from the start time. The remaining time on the Pygame timer is calculated by subtracting the elapsed time (i.e., the difference between the current time and the start time) from the total duration of the timer.
 </details>
 
+---
+
 ## Question 5
 
 How is the Pygame timer display updated in the code?
@@ -423,3 +425,5 @@ How is the Pygame timer display updated in the code?
 <details>
   <summary>Answer</summary>d) By rendering the updated text onto the screen surface. The Pygame timer display is updated by rendering the updated text (i.e., the remaining time on the timer) onto the screen surface using the screen.blit() method. This method takes a surface object (in this case, the text object created with the updated remaining time) and adds it to the screen at the specified coordinates.
 </details>
+
+# 5. Mini Project - Toggling between different feature v2
