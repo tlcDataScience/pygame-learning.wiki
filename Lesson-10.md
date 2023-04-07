@@ -304,3 +304,122 @@ while running:
 ```python
 pygame.quit()
 ```
+
+# Review Question
+
+```python
+import pygame
+
+# Initialize Pygame and create a display window
+pygame.init()
+screen = pygame.display.set_mode((400, 300))
+pygame.display.set_caption("Timer")
+
+# Set the duration of the timer and get the start time
+duration = 10  # seconds
+start_time = pygame.time.get_ticks()
+
+# Create a font object for displaying the timer
+font = pygame.font.Font(None, 36)
+
+# Main loop that runs until the timer runs out
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+
+    # Calculate the elapsed time and remaining time on the timer
+    elapsed_time = (pygame.time.get_ticks() - start_time) / 1000  # convert to seconds
+    remaining_time = duration - elapsed_time
+
+    # Render the updated timer text onto the screen
+    text = font.render("Time remaining: " + str(int(remaining_time)), True, (255, 0, 0))
+    screen.blit(text, (100, 100))
+
+    # Update the display window
+    pygame.display.update()
+
+    # End the timer when the remaining time reaches zero
+    if remaining_time <= 0:
+        running = False
+
+# Quit Pygame when the timer ends
+pygame.quit()
+```
+
+## Question 1
+
+What does the function pygame.time.get_ticks() return in relation to the Pygame timer?
+
+<li>The duration of the timer in milliseconds
+<li>The elapsed time since Pygame was initialized in milliseconds
+<li>The remaining time on the timer in milliseconds
+<li>The time at which the timer will end in milliseconds
+
+</ol>
+<details>
+  <summary>Answer</summary>b) The elapsed time since Pygame was initialized in milliseconds. The get_ticks() function returns the number of milliseconds that have passed since Pygame was initialized. In the context of the Pygame timer, this value is used to calculate the elapsed time since the timer was started.
+</details>
+
+---
+
+## Question 2
+
+How is the timer ended in the code for basic timer?
+
+<ol type="a">
+<li>By calling the pygame.quit() function
+<li>By setting running to False when remaining_time is less than or equal to zero
+<li>By calling the pygame.time.get_ticks() function
+<li>By calling the pygame.display.set_caption() function
+</ol>
+<details>
+  <summary>Answer</summary> b) By setting running to False when remaining_time is less than or equal to zero. This stops the main loop and ends the timer.
+</details>
+
+---
+
+## Question 3
+
+What is the purpose of the pygame.font.Font() function in the Pygame timer code?
+
+<ol type="a">
+<li>To import a font into Pygame
+<li>To create a font object to display text on the screen
+<li>To set the font size for the timer display
+<li>To specify the font color for the timer display
+</ol>
+<details>
+  <summary>Answer</summary>b) To create a font object to display text on the screen. The pygame.font.Font() function is used to create a font object that can be used to render text on the screen. In the Pygame timer code, this font object is used to display the remaining time in red on the screen.
+</details>
+
+---
+
+## Question 4
+
+How is the remaining time on the Pygame timer calculated?
+
+<ol type="a">
+<li>By subtracting the current time from the start time
+<li>By adding the duration to the elapsed time
+<li>By dividing the duration by the elapsed time
+<li>By multiplying the elapsed time by the duration
+</ol>
+<details>
+  <summary>Answer</summary> a) By subtracting the current time from the start time. The remaining time on the Pygame timer is calculated by subtracting the elapsed time (i.e., the difference between the current time and the start time) from the total duration of the timer.
+</details>
+
+## Question 5
+
+How is the Pygame timer display updated in the code?
+
+<ol type="a">
+<li>By calling the pygame.time.get_ticks() function
+<li>By calling the pygame.display.set_caption() function
+<li>By creating a new Font object for each update
+<li>By rendering the updated text onto the screen surface
+</ol>
+<details>
+  <summary>Answer</summary>d) By rendering the updated text onto the screen surface. The Pygame timer display is updated by rendering the updated text (i.e., the remaining time on the timer) onto the screen surface using the screen.blit() method. This method takes a surface object (in this case, the text object created with the updated remaining time) and adds it to the screen at the specified coordinates.
+</details>
