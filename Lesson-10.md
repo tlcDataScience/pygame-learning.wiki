@@ -1,11 +1,27 @@
-![work-in-progress](https://user-images.githubusercontent.com/102406967/212457728-bd5430af-34be-46c8-9950-9424c659b69c.png)
+# Table of contents
 
-The objective of this lesson:
+| Content             | Remark                 |
+| ------------------- | ---------------------- |
+| 1. Objective        | ---                    |
+| 2. Recap            | ---                    |
+| 3. Lesson           | ---                    |
+| 4. Review Questions | To check understanding |
+| 5. Mini Project     | Bonus Task             |
+
+# 1. Objective
+
 - Creating a countdown - Basic Timer
-- Creating a countdown - Advance Timer with different color themes 
-- Creating a countdown - Advance Timer with an initial input()
+- Creating a countdown - Advance Timer with different color themes
 
-# Basic Timer
+# 2. Recap on Pygame Basics
+
+# 3. Creating a timer
+
+## 3.1 Creating a basic timer
+
+## 3.1.1 What is a basic timer?
+
+## 3.1.2 Step-by-step guide
 
 Here is a step-by-step guide to create the timer:
 
@@ -69,8 +85,11 @@ pygame.quit()
 
 This should create a timer in Pygame that counts down from the specified duration and displays the remaining time in red on the screen. You can adjust the duration, screen
 
+## 3.2 Creating an advance timer with different color themes
 
-# Advance Timer
+## 3.2.1 What is an advance timer?
+
+## 3.2.2 Step-by-step guide
 
 Step-by-Step Guide:
 
@@ -194,7 +213,6 @@ while running:
         running = False
 ```
 
-
 # Advance Timer with input
 
 Here is a step-by-step guide to create the timer:
@@ -286,4 +304,3 @@ while running:
 ```python
 pygame.quit()
 ```
-
