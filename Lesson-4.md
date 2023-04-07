@@ -69,264 +69,280 @@ In this lesson, we will be having an end goal of creating drawings with pygame b
 
 ## 3.1 Draw Rectangle
 
-The first shape that we will be creating is a rectangle. A rectangle is a shape that is made of 4 sides and are connected at 90 degrees angle. To draw a rectangle in Python we can begin by creating a pygame rectangle object.
+To create a rectangle using pygame, we first need to create a pygame.Rect object. A rectangle has four sides, and its sides are connected at 90-degree angles. To create a rectangle using pygame, we can use the following syntax: pygame.Rect(left, top, width, height). Here, we need to specify the position of the top-left corner of the rectangle, along with its width and height.
 
-The syntax the creating a pygame.Rect is `Rect(left, top, width, height)`
-We will pass in the values of the top left corner followed by the width and height.
+Once we have created a pygame.Rect object, we can draw the rectangle using `pygame.draw.rect()`. The syntax for `pygame.draw.rect()` is `pygame.draw.rect(surface, color, rect)`. Here, surface refers to the surface on which the rectangle will be drawn, color specifies the color of the rectangle, and rect refers to the pygame.Rect object we created earlier.
 
-We can then draw the rectangle by `pygame.draw.rect(WINDOW, RED, rectangle1)`.
+`pygame.draw.rect(surface, color, rect, width=0)` takes several parameters:
 
-`WINDOW` means the window that the rectangle will be drawn.  
-`RED` means `(255, 0, 0)` previously defined above.  
-`rectangle1` refers rectangle to be drawn.
+- `surface`: The surface on which to draw the rectangle. This can be a pygame.Surface object.
+- `color`: The color of the rectangle in RGB format. This can be a tuple, list or any other sequence of three integers representing the red, green and blue components of the color. For example, (255, 0, 0) represents red, (0, 255, 0) represents green, and (0, 0, 255) represents blue.
+- `rect`: A pygame.Rect object that specifies the dimensions of the rectangle. This can be created using the pygame.Rect() constructor or by passing a tuple containing the (x, y, width, height) coordinates of the rectangle.
+- `width (optional)`: The width of the rectangle's outline in pixels. If 0 or not provided, the rectangle will be filled with the color.
 
-```python
-        rectangle1 = pygame.Rect(10, 30, 50, 70)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
-```
-
-We can also create other variation of the rectange by changing the position, dimensions & color.
+For example, if we want to draw a red rectangle in the WINDOW surface, we can use the following code:
 
 ```python
-        rectangle1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
+# Create a pygame.Rect object
+rectangle1 = pygame.Rect(100, 100, 50, 50)
 
-        rectangle2 = pygame.Rect(50, 70, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, BLUE, rectangle2)
+# Draw the rectangle on the WINDOW surface
+pygame.draw.rect(WINDOW, RED, rectangle1)
 
-        rectangle3 = pygame.Rect(100, 150, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
 ```
 
-Run the following code to see the variations of rectangle.
+In this code, rectangle1 is a pygame.Rect object that represents a rectangle with a top-left corner at (`100, 100)`, a width of `50` pixels, and a height of `50` pixels. We then use `pygame.draw.rect()` to draw the rectangle on the WINDOW surface, using the color RED (which we defined earlier).
+
+---
+
+We can create different variations of a rectangle in pygame by changing its position, dimensions, and color. To do this, we can create new pygame.Rect objects with different parameters.
+
+For example, if we want to create a red rectangle with a top-left corner at `(10, 30)`, a width of `50` pixels, and a height of `70` pixels, we can use the following code:
+
+```python
+rectangle1 = pygame.Rect(10, 30, 50, 70)
+pygame.draw.rect(WINDOW, RED, rectangle1)
+```
+
+This will create a red rectangle at `(10, 30)` with a width of `50` pixels and a height of `70` pixels.
+
+Similarly, if we want to create a blue rectangle with a top-left corner at `(50, 70)`, a width of `50` pixels, and a height of `70` pixels, we can use the following code:
+
+```python
+rectangle2 = pygame.Rect(50, 70, 50, 70)
+pygame.draw.rect(WINDOW, BLUE, rectangle2)
+```
+
+This will create a blue rectangle at `(50, 70)` with a width of `50` pixels and a height of `70` pixels.
+
+Additionally, we can also change the thickness of the rectangle by passing a third argument to `pygame.draw.rect()`. For example, if we want to create a blue rectangle with a top-left corner at `(100, 150)`, a width of `50` pixels, a height of `70` pixels, and a border thickness of `3` pixels, we can use the following code:
+
+```python
+rectangle3 = pygame.Rect(100, 150, 50, 70)
+pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
+```
+
+This will create a blue rectangle at (100, 150) with a width of 50 pixels, a height of 70 pixels, and a border thickness of 3 pixels.
+
+Here's a summarised code with comments:
+
+```python
+# Create a red rectangle with a top-left corner at (10, 30), a width of 50 pixels, and a height of 70 pixels
+rectangle1 = pygame.Rect(10, 30, 50, 70)
+pygame.draw.rect(WINDOW, RED, rectangle1)
+
+# Create a blue rectangle with a top-left corner at (50, 70), a width of 50 pixels, and a height of 70 pixels
+rectangle2 = pygame.Rect(50, 70, 50, 70)
+pygame.draw.rect(WINDOW, BLUE, rectangle2)
+
+# Create a blue rectangle with a top-left corner at (100, 150), a width of 50 pixels, a height of 70 pixels, and a border thickness of 3 pixels
+rectangle3 = pygame.Rect(100, 150, 50, 70)
+pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
+```
+
+### 3.1.1 Activity
+
+Based on the code snippets, try writing out a complete pygame code for it. You may use the following sample code
 
 ```python
 import pygame
 
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
+# Initialize pygame
+pygame.init()
 
+# Define the colors we will use (RGB format)
 RED = (255, 0, 0)
-GREEN = (0, 255, 0)
 BLUE = (0, 0, 255)
 
-# The main game loop
+# Set up the display window
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 400
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+pygame.display.set_caption('Rectangles')
 
-def main():
+# Create a clock object to control the frame rate
+clock = pygame.time.Clock()
 
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)
-    PADDING = 20
+# Create a red rectangle with a top-left corner at (10, 30), a width of 50 pixels, and a height of 70 pixels
+rectangle1 = pygame.Rect(10, 30, 50, 70)
 
-    run = True
+# Create a blue rectangle with a top-left corner at (50, 70), a width of 50 pixels, and a height of 70 pixels
+rectangle2 = pygame.Rect(50, 70, 50, 70)
 
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
+# Create a blue rectangle with a top-left corner at (100, 150), a width of 50 pixels, a height of 70 pixels, and a border thickness of 3 pixels
+rectangle3 = pygame.Rect(100, 150, 50, 70)
 
-    while run :
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                pass
+# Start the main game loop
+running = True
+while running:
+    # Handle events
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
 
+    # Fill the window with white
+    WINDOW.fill((255, 255, 255))
 
-        rectangle1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
+    # Draw the rectangles
+    pygame.draw.rect(WINDOW, RED, rectangle1)
+    pygame.draw.rect(WINDOW, BLUE, rectangle2)
+    pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
 
-        rectangle2 = pygame.Rect(50, 70, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, BLUE, rectangle2)
+    # Update the screen
+    pygame.display.flip()
 
-        rectangle3 = pygame.Rect(100, 150, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
+    # Limit the frame rate to 60 fps
+    clock.tick(60)
 
-        #pygame.display.update()
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
+# Quit pygame
+pygame.quit()
 ```
-
-Before we move to the next section, think about how can we use this function to create square?
 
 ## 3.2 Draw Circle & Ellipses
 
-The syntax the creating a pygame.Rect is `Rect(left, top, width, height)`
-We will pass in the values of the top left corner followed by the width and height.
+Moving on.. to create a rectangle in Pygame, we can use the pygame.Rect class. The syntax for creating a pygame.Rect object is `Rect(left, top, width, height)`. We need to pass in the values of the top-left corner of the rectangle, followed by the width and height.
 
-We can then draw the circle by `pygame.draw.circle(WINDOW, BLUE, (50,70), 10)`. For c
+Once we have created a pygame.Rect object, we can draw it on the screen using the `pygame.draw.rect()` function. The function takes three arguments: the window to draw on, the color of the rectangle, and the pygame.Rect object representing the rectangle.
 
-```python
+Similarly, we can create a circle in Pygame using the `pygame.draw.circle() `function. The function takes four arguments: the window to draw on, the color of the circle, the center point of the circle (specified as an (x, y) tuple), and the radius of the circle.
 
-        rectangle1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
+`pygame.draw.circle(surface, color, center, radius, width=0)` takes several parameters:
 
-        rectangle2 = pygame.Rect(50, 70, 50, 70) # circle(surface, color, center, radius)
-        pygame.draw.circle(WINDOW, BLUE, (50,70), 10)
+- `surface`: The surface on which to draw the circle. This can be a pygame.Surface object.
+- `color`: The color of the circle in RGB format. This can be a tuple, list or any other sequence of three integers representing the red, green and blue components of the color. For example, (255, 0, 0) represents red, (0, 255, 0) represents green, and (0, 0, 255) represents blue.
+- `center`: A tuple containing the (x, y) coordinates of the center of the circle.
+- `radius`: The radius of the circle in pixels.
+- `width (optional)`: The width of the circle's outline in pixels. If 0 or not provided, the circle will be filled with the color.
 
-        rectangle3 = pygame.Rect(100, 150, 50, 70) # ellipse(surface, color, rect)
-        pygame.draw.ellipse(WINDOW, GREEN, rectangle3)
-```
-
-Full Code
+Here's an example code snippet that creates and displays a blue circle with a center point of (50, 70) and a radius of 10:
 
 ```python
-# Creating shapes
-
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
+# Define the colors we will use (RGB format)
 RED = (255, 0, 0)
-GREEN = (0, 255, 0)
 BLUE = (0, 0, 255)
+GREEN = (0, 255, 0)
 
-# The main game loop
+# Create a red rectangle at position (10, 30) with width 50 and height 70
+shape1 = pygame.Rect(10, 30, 50, 70)
+pygame.draw.rect(WINDOW, RED, shape1)
 
-def main():
+# Create a blue circle with center at (50, 70) and radius 10
+pygame.draw.circle(WINDOW, BLUE, (50,70), 10)
 
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)
-    PADDING = 20
-
-    run = True
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    while run :
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                pass
-
-
-        rectangle1 = pygame.Rect(10, 30, 50, 70) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
-
-        rectangle2 = pygame.Rect(50, 70, 50, 70) # circle(surface, color, center, radius)
-        pygame.draw.circle(WINDOW, BLUE, (50,70), 10)
-
-        rectangle3 = pygame.Rect(100, 150, 50, 70) # ellipse(surface, color, rect)
-        pygame.draw.ellipse(WINDOW, GREEN, rectangle3)
-
-
-        # pygame.draw.rect(WINDOW, BLUE, rectangle1)
-
-        # pygame.draw.circle(WINDOW, BLUE, (200, 90), 40, 2)
-
-        #pygame.display.update()
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
+# Create a green ellipse at position (100, 150) with width 50 and height 70
+shape3 = pygame.Rect(100, 150, 50, 70)
+pygame.draw.ellipse(WINDOW, GREEN, shape3)
 ```
+
+---
+
+**Why `pygame.draw.circle` does not use `pygame.rect`?**
+
+While the `pygame.draw.rect()` function draws a rectangle shape, the `pygame.draw.circle()` function draws a circle shape which requires a different set of parameters.
+
+Specifically, the `pygame.draw.circle()` function takes a surface object, a color, a center point (as a tuple of (x, y) coordinates), and a radius value.
+
+In the provided code snippet, the `pygame.Rect()` function is used to create a rectangle object rectangle2 which is then passed to the `pygame.draw.circle()` function as the second parameter (i.e., the color parameter). This is actually incorrect, as the color parameter should be a tuple of RGB values, not a `pygame.Rect()` object.
 
 ## 3.3 Draw Line
 
-`pygame.draw.line(WINDOW, RED, (30,50), (300, 50))` - To explain
+To draw a line in Pygame, you can use the pygame.draw.line() function. This function takes several parameters:
+
+- `surface`: the surface on which to draw the line
+- `color`: the color of the line, in RGB format
+- `start_pos`: the starting position of the line, as a tuple of (x, y) coordinates
+- `end_pos`: the ending position of the line, as a tuple of (x, y) coordinates
+- `width`: the width of the line (in pixels)
+
+Here's an example of how to draw a line in Pygame:
 
 ```python
-
-# Creating shapes
-
 import pygame
 
-# Game Setup
+# Initialize pygame
+pygame.init()
+
+# Set up the display window
 WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
+WINDOW_HEIGHT = 400
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+pygame.display.set_caption('Line')
 
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
+# Define the color we will use (RGB format)
+BLACK = (0, 0, 0)
 
-# The main game loop
+# Draw a black line from (0, 0) to (400, 400)
+pygame.draw.line(WINDOW, BLACK, (0, 0), (400, 400), 5)
 
-def main():
+# Start the main game loop
+running = True
+while running:
+    # Handle events
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
 
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)
-    PADDING = 20
+    # Update the screen
+    pygame.display.flip()
 
-    run = True
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    while run :
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                pass
-
-        pygame.draw.line(WINDOW, RED, (30,50), (300, 50)) # line(surface, color, start_pos, end_pos)
-
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
+# Quit pygame
+pygame.quit()
 ```
+
+This code will draw a black line from the top-left corner of the screen to the bottom-right corner, with a width of 5 pixels. You can adjust the `start_pos`, `end_pos`, and `width` parameters to create different line shapes and styles.
 
 ## 3.4 Draw Polygon
 
-```python
-pygame.draw.polygon(WINDOW, GREEN, ((100, 140), (120, 120), (130, 160), (120, 200), (110, 180))) # polygon(surface, color, points, width=0) -> Rect
-```
+To draw a polygon in Pygame, you can use the pygame.draw.polygon() function. This function takes several parameters:
+
+- `surface`: the surface on which to draw the polygon
+- `color`: the color of the polygon, in RGB format
+  points: a list of (x, y) tuples that define the vertices of the polygon
+- `width`: the width of the polygon's outline (in pixels). If 0, the polygon will be filled.
+
+Here's an example of how to draw a polygon in Pygame:
 
 ```python
-# Creating shapes
-
 import pygame
 
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
+# Initialize pygame
+pygame.init()
 
+# Set up the display window
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 400
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+pygame.display.set_caption('Polygon')
+
+# Define the colors we will use (RGB format)
+BLACK = (0, 0, 0)
 RED = (255, 0, 0)
 GREEN = (0, 255, 0)
 BLUE = (0, 0, 255)
 
-# The main game loop
+# Define the vertices of the polygon as a list of (x, y) tuples
+vertices = [(200, 50), (300, 200), (250, 300), (150, 300), (100, 200)]
 
-def main():
+# Draw the polygon with a green outline and a red fill
+pygame.draw.polygon(WINDOW, GREEN, vertices, 2)
+pygame.draw.polygon(WINDOW, RED, vertices, 0)
 
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)
-    PADDING = 20
+# Start the main game loop
+running = True
+while running:
+    # Handle events
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
 
-    run = True
+    # Update the screen
+    pygame.display.flip()
 
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    while run :
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                pass
-
-        pygame.draw.polygon(WINDOW, GREEN, ((100, 140), (120, 120), (130, 160), (120, 200), (110, 180))) # polygon(surface, color, points, width=0) -> Rect
-
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
+# Quit pygame
+pygame.quit()
 ```
+
+This code will draw a polygon with five vertices on the screen, with a green outline and a red fill. You can adjust the `vertices`, `color`, and `width` parameters to create different polygon shapes and styles.
 
 ## 3.5 Activity
 
@@ -402,21 +418,109 @@ if __name__ == "__main__":
 
 ## Question 1
 
+Which of the following is the correct syntax for creating a Pygame Rect object?
+
+<ol type="a">
+  <li>pygame.rect(10, 20, 30, 40)</li>
+  <li>pygame.Rect(10, 20, 30, 40)</li>
+  <li>pygame.draw.rect(10, 20, 30, 40)</li>
+  <li>rect(10, 20, 30, 40)</li>
+</ol>
+<details>
+  <summary>Answer</summary>
+b) pygame.Rect(10, 20, 30, 40)
+
+Explanation: The correct syntax for creating a Pygame Rect object is pygame.Rect(left, top, width, height).
+
+</details>
+
 ---
 
 ## Question 2
+
+What is the purpose of the width parameter in the pygame.draw.line() function?
+
+<ol type="a">
+  <li>To set the thickness of the line</li>
+  <li>To set the color of the line</li>
+  <li>To set the length of the line</li>
+   <li>To set the shape of the line</li>
+</ol>
+
+<details>
+  <summary>Answer</summary>
+  
+a) To set the thickness of the line
+
+Explanation: The width parameter in the pygame.draw.line() function is used to set the thickness of the line.
+
+</details>
 
 ---
 
 ## Question 3
 
+Which of the following is the correct syntax for drawing a circle in Pygame?
+
+<ol type="a">
+  <li>pygame.circle(SURFACE, color, center, radius)</li>
+  <li>pygame.draw.circle(surface, color, center, radius)</li>
+  <li>pygame.draw.circle(SURFACE, color, center, radius)</li>
+  <li>pygame.draw.circle(color, center, radius)</li>
+</ol>
+
+<details>
+  <summary>Answer</summary>
+
+b) pygame.draw.circle(surface, color, center, radius)
+
+Explanation: The correct syntax for drawing a circle in Pygame is pygame.draw.circle(surface, color, center, radius).
+
+</details>
+
 ---
 
 ## Question 4
 
+What is the difference between the pygame.draw.polygon() function with a width of 0 and a non-zero width?
+
+<ol type="a">
+  <li>There is no difference</li>
+  <li>A width of 0 fills the polygon, while a non-zero width only outlines it</li>
+  <li>A width of 0 only outlines the polygon, while a non-zero width fills it</li>
+  <li>A width of 0 outlines the polygon and fills it</li>
+</ol>
+
+<details>
+  <summary>Answer</summary>
+  
+ b) A width of 0 fills the polygon, while a non-zero width only outlines it
+
+Explanation: The width parameter in the pygame.draw.polygon() function determines whether the polygon is filled or only outlined. A width of 0 fills the polygon, while a non-zero width only outlines it.
+
+</details>
+
 ---
 
 ## Question 5
+
+What are the parameters for the `pygame.draw.ellipse()` function?
+
+<ol type="a">
+  <li>surface, color, center, radius</li>
+  <li>surface, color, rect</li>
+  <li>surface, color, points</li>
+  <li>color, points</li>
+</ol>
+
+<details>
+  <summary>Answer</summary>
+  
+b) surface, color, rect
+
+Explanation: The parameters for the pygame.draw.ellipse() function are surface, color, rect, where rect is a Pygame Rect object that defines the position and size of the ellipse.
+
+</details>
 
 ---
 
