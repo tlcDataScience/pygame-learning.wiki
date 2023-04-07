@@ -12,7 +12,62 @@
 
 - Creating an Interactive Bar in Pygame
 
-# 2. Recap on Pygame Basics
+## 2. Recap on Pygame Basics
+
+Let's begin by running a sample code using Python pygame in the previous lessons focusing on keyboard input
+
+## 2.1 Creating Pygame Window & Background Color
+
+### Sample Code
+
+```python
+import pygame
+
+pygame.init()
+
+# Colours
+BACKGROUND = (255, 255, 255)
+
+# Game Setup
+WINDOW_WIDTH = 400
+WINDOW_HEIGHT = 300
+
+WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
+
+# The main game loop
+while True :
+    # Get inputs
+    for event in pygame.event.get() :
+      pass
+
+    # Render elements of the game
+    WINDOW.fill(BACKGROUND)
+    pygame.display.update()
+```
+
+## 2.2 Mini Refresher
+
+```python
+# Create a red rectangle with a top-left corner at (10, 30), a width of 50 pixels, and a height of 70 pixels
+rectangle1 = pygame.Rect(10, 30, 50, 70)
+pygame.draw.rect(WINDOW, RED, rectangle1)
+
+# Create a blue rectangle with a top-left corner at (50, 70), a width of 50 pixels, and a height of 70 pixels
+rectangle2 = pygame.Rect(50, 70, 50, 70)
+pygame.draw.rect(WINDOW, BLUE, rectangle2)
+
+# Create a blue rectangle with a top-left corner at (100, 150), a width of 50 pixels, a height of 70 pixels, and a border thickness of 3 pixels
+rectangle3 = pygame.Rect(100, 150, 50, 70)
+pygame.draw.rect(WINDOW, BLUE, rectangle3, 3)
+```
+
+To check your understanding of Pygame mechanics, here are some questions
+
+- What library is being used in this code?
+- What does the pygame.Rect() function do?
+- How many rectangles are being created in this code?
+- What are the dimensions of the first rectangle?
+- What color is the second rectangle?
 
 # 3. Lesson
 
