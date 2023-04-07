@@ -376,6 +376,7 @@ What does pygame.image.load() function do?
   A) Loads an image from a file into a Pygame Surface
 Explanation: The pygame.image.load() function is used to load an image from a file into a Pygame Surface object.
   </details>
+  
 ---
 
 ## Question 2
@@ -394,6 +395,7 @@ What is a Surface object in Pygame?
   B) A container for images in Pygame
 Explanation: A Surface object in Pygame is a container for images. It provides methods for drawing and manipulating images.
   </details>
+
 ---
 
 ## Question 3
@@ -411,6 +413,7 @@ What is the purpose of the Pygame function pygame.quit()?
   A) Closes the Pygame library and quits the game.
 Explanation: The pygame.quit() function is used for closing the Pygame library and quitting the game. It should be called at the end of the game loop to properly shut down the Pygame library and free up system resources.
   </details>
+
 ---
 
 ## Question 4
@@ -428,6 +431,7 @@ What is the difference between a Pygame Surface and a Pygame Rect?
   <summary>Answer</summary>D) A Rect is an object that defines a rectangular area on a Surface.
 Explanation: A Pygame Rect object is an object that defines a rectangular area on a Surface. It is used for specifying the position and size of images and sprites on a Surface. A Surface is a container for images, and does not have the same positioning and sizing capabilities as a Rect.
   </details>
+
 ---
 
 ## Question 5
