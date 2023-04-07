@@ -1,9 +1,22 @@
-![work-in-progress](https://user-images.githubusercontent.com/102406967/212457739-eb2d75d3-3e44-4a87-8bab-ffad23e446c7.png)
+# Table of contents
 
-The objective of this lesson:
+| Content             | Remark                 |
+| ------------------- | ---------------------- |
+| 1. Objective        | ---                    |
+| 2. Recap            | ---                    |
+| 3. Lesson           | ---                    |
+| 4. Review Questions | To check understanding |
+| 5. Mini Project     | Bonus Task             |
+
+# 1. Objective
+
 - Text box Input
 
-# Basic Textbox Input
+# 2. Recap on Pygame Basics
+
+## 3.1 Creating a basic textbox input
+
+## 3.2 Creating an advance textbox input with different color themes
 
 Here is a step-by-step guide to create the textbox input:
 
@@ -19,9 +32,9 @@ import pygame
 pygame.init()
 ```
 
-3. Set up the display using `pygame.display.set_mode((width, height)), where widthandheightare the dimensions of the window. 
+3. Set up the display using `pygame.display.set_mode((width, height)), where widthandheightare the dimensions of the window.
 
-```python 
+```python
 screen = pygame.display.set_mode((400, 300))
 pygame.display.set_caption("Input Example")
 ```
@@ -37,6 +50,7 @@ font = pygame.font.Font(None, 32)
 ```python
 text_input = pygame.Rect(100, 150, 140, 32)
 ```
+
 6. Set the inactive and active colors for the text input box using pygame.Color().
 
 ```python
@@ -74,7 +88,7 @@ while running:
 9. If the event type is QUIT, set running to False to end the loop.
 
 ```python
-    for event in pygame.event.get(): 
+    for event in pygame.event.get():
         if event.type == pygame.QUIT: ## <---
             running = False
         if event.type == pygame.KEYDOWN:
@@ -91,8 +105,8 @@ while running:
 10. If the event type is KEYDOWN, handle the input. Use if event.key == pygame.K_RETURN: to print the text entered. Use elif event.key == pygame.K_BACKSPACE: to handle backspace. For other keys, add the unicode character to the text variable.
 
 ```python
-    for event in pygame.event.get(): 
-        if event.type == pygame.QUIT: 
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
             running = False
         if event.type == pygame.KEYDOWN: ## <---
             if event.key == pygame.K_RETURN:
