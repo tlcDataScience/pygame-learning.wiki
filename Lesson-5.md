@@ -1,740 +1,330 @@
+# Table of contents
+
+| Content             | Remark                 |
+| ------------------- | ---------------------- |
+| 1. Objective        | ---                    |
+| 2. Recap            | ---                    |
+| 3. Lesson           | ---                    |
+| 4. Review Questions | To check understanding |
+| 5. Mini Project     | Bonus Task             |
+
 # Objective
-- Drawing Objects in Pygame + Text (Concurrently)
-- Dynamic moving of Drawn Objects in Pygame (Dynamic bounce)
-- Creating an interactive bar in Pygame
 
-# Dynamic Bounce
+- Creating an Interactive Bar in Pygame
 
-This is a simple pygame script that creates a circle and moves it around the window. The circle changes color when the "x" key is pressed.
+# 2. Recap on Pygame Basics
 
-The script first imports the necessary libraries: random and pygame. It then sets up some constants for the window size and colors.
+# 3. Lesson
 
-In the main function, the script initializes pygame, sets up the window with a white background, and sets up some variables for the circle's position and movement. The script then enters a game loop that will run until the user quits the game by pressing the "q" key.
+# 3.1 Creating a Interactive Bar
 
-Inside the game loop, the script checks for inputs from the user. If the "q" key is pressed, the run variable is set to False and the game loop will end. If the "x" key is pressed, the circle's color is changed to a random selection from the available colors.
+Pygame is a popular Python library used for creating video games and multimedia applications. In this section, we will be learning how to create an interactive rectangle in Pygame using variables to hold its width.
 
-The script then checks if the circle has hit the edge of the window. If it has, the direction of movement is reversed. The circle's position is then updated based on its movement speed.
+To get started, we will break down the code into smaller steps:
 
-Finally, the script draws the circle on the window and updates the display. The game loop runs at 60 frames per second, as set by the clock.tick(60) statement.
+1. Import the Pygame library and initialize the game:
 
-Overall, this script is a simple example of using pygame to create graphics and handle user input.
-
-## Sample Code 
 ```python
-
-# Creating shapes
-import random
 import pygame
 
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
+pygame.init()
 
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-
- 
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-    c = RED
-    Selection = [GREEN, BLUE]
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    move_w = 3
-    move_h = 3
-
-    while run :
-
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_q:
-                    run = False
-                if event.key == pygame.K_x:
-                    c = random.choice(Selection)
-                    Selection = [RED, GREEN, BLUE]
-                    Selection.remove(c)
-
-        if w < PADDING or w > WINDOW_WIDTH - PADDING:
-            move_w *= -1
-        
-        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
-            move_h *= -1
-
-        # UPDATE
-        w += move_w
-        h += move_h
-
-        pygame.draw.circle(WINDOW, c, (w,h), 10)
-        
-        #pygame.display.update()
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-```
-# Color change?
-```python
-
-
-# Creating shapes
-import random
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-
- 
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-    c = RED
-    Selection = [GREEN, BLUE]
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    move_w = 3
-    move_h = 3
-
-    while run :
-
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_q:
-                    run = False
-                if event.key == pygame.K_x:
-                    c = (random.randint(0,255),random.randint(0,255),random.randint(0,255))
-
-        if w < PADDING or w > WINDOW_WIDTH - PADDING:
-            move_w *= -1
-        
-        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
-            move_h *= -1
-
-        # UPDATE
-        w += move_w
-        h += move_h
-
-        pygame.draw.circle(WINDOW, c, (w,h), 10)
-        
-        #pygame.display.update()
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
+# Create a display window
+screen = pygame.display.set_mode((640, 480))
 ```
 
-Rainbow move
+2. Define the variables for the rectangle:
+
 ```python
+# Set the initial width of the rectangle
+rect_width = 50
 
-# Creating shapes
-import random
-import pygame
+# Set the position of the rectangle on the screen
+rect_x = 100
+rect_y = 100
 
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-
- 
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-    c = RED
-    Selection = [GREEN, BLUE]
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    move_w = 3
-    move_h = 3
-
-    while run :
-
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_q:
-                    run = False
-                
-        c = (random.randint(0,255),random.randint(0,255),random.randint(0,255))
-
-        if w < PADDING or w > WINDOW_WIDTH - PADDING:
-            move_w *= -1
-        
-        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
-            move_h *= -1
-
-        # UPDATE
-        w += move_w
-        h += move_h
-
-        pygame.draw.circle(WINDOW, c, (w,h), 10)
-        
-        #pygame.display.update()
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
-```
-Transition 
-``` python
-
-
-# Creating shapes
-import random
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-
- 
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-    c = RED
-    Selection = [GREEN, BLUE]
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    move_w = 3
-    move_h = 3
-
-    r,g,b = 100, 100, 100
-
-    while run :
-
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_q:
-                    run = False
-        
-        if random.randint(0,1) != 0:
-            if r < 255:
-                r += 5
-        else:
-            if r > 0:
-                r -= 5
-
-        if random.randint(0,1) != 0:
-            if b < 255:
-                b += 5
-        else:
-            if b > 0:
-                b -= 5
-
-        if random.randint(0,1) != 0:
-            if g < 255:
-                g += 5
-        else:
-            if g > 0:
-                g -= 5
-
-        c = (r,g,b)
-        print(c)
-
-        if w < PADDING or w > WINDOW_WIDTH - PADDING:
-            move_w *= -1
-        
-        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
-            move_h *= -1
-
-        # UPDATE
-        w += move_w
-        h += move_h
-
-        pygame.draw.circle(WINDOW, c, (w,h), 10)
-        
-        #pygame.display.update()
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
-
+# Define the color of the rectangle
+rect_color = (255, 255, 255)
 ```
 
-
-Adding text 
-
-```python
-# Creating shapes
-import random
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-
- 
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-    c = RED
-    Selection = [GREEN, BLUE]
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    move_w = 3
-    move_h = 3
-
-    label = 'Moving Ball'
-    font = pygame.font.Font('freesansbold.ttf', 32)
-    TextLabel = font.render(str(label), True, (0,0,0), (255,255,255))
-    TextRect = TextLabel.get_rect(center=(WINDOW_WIDTH//2, 45))  
-
-    while run :
-
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_q:
-                    run = False
-                if event.key == pygame.K_x:
-                    c = random.choice(Selection)
-                    Selection = [RED, GREEN, BLUE]
-                    Selection.remove(c)
-
-        if w < PADDING or w > WINDOW_WIDTH - PADDING:
-            move_w *= -1
-        
-        if h < PADDING or h > WINDOW_HEIGHT - PADDING:
-            move_h *= -1
-
-        # UPDATE
-        w += move_w
-        h += move_h
-
-        WINDOW.blit(TextLabel, TextRect)
-        pygame.draw.circle(WINDOW, c, (w,h), 10)
-        
-        #pygame.display.update()
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
- ```
-```python
-
-# Creating shapes
-import random
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-
- 
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-    c = RED
-    Selection = [GREEN, BLUE]
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    move_w = 3
-    move_h = 3
-
-    label = 'Moving Ball'
-    font = pygame.font.Font('freesansbold.ttf', 32)
-    TextLabel = font.render(str(label), True, (0,0,0), (255,255,255))
-    TextRect = TextLabel.get_rect(center=(WINDOW_WIDTH//2, 45))  
-
-    freeze = False
-
-    while run :
-
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_q:
-                    run = False
-                if event.key == pygame.K_x:
-                    c = random.choice(Selection)
-                    Selection = [RED, GREEN, BLUE]
-                    Selection.remove(c)
-                if event.key == pygame.K_f:
-                    freeze = not(freeze)
-        if not freeze:
-            if w < PADDING or w > WINDOW_WIDTH - PADDING:
-                move_w *= -1
-            
-            if h < PADDING or h > WINDOW_HEIGHT - PADDING:
-                move_h *= -1
-
-            # UPDATE
-            w += move_w
-            h += move_h
-
-        
-            WINDOW.blit(TextLabel, TextRect)
-            pygame.draw.circle(WINDOW, c, (w,h), 10)
-            
-            #pygame.display.update()
-            pygame.display.flip()
-            clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
- ```
+3. Draw the rectangle on the screen:
 
 ```python
+# Draw the rectangle on the screen
+pygame.draw.rect(screen, rect_color, (rect_x, rect_y, rect_width, 50))
 
-# Creating shapes
-import random
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-
- 
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-    c = RED
-    Selection = [GREEN, BLUE]
-
-    w, h = WINDOW_WIDTH//2, WINDOW_HEIGHT//2
-
-    move_w = 3
-    move_h = 3
-
-    
-
-    freeze = False
-
-    while run :
-
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_q:
-                    run = False
-                if event.key == pygame.K_x:
-                    c = random.choice(Selection)
-                    Selection = [RED, GREEN, BLUE]
-                    Selection.remove(c)
-                if event.key == pygame.K_f:
-                    freeze = not(freeze)
-        if not freeze:
-            if w < PADDING or w > WINDOW_WIDTH - PADDING:
-                move_w *= -1
-            
-            if h < PADDING or h > WINDOW_HEIGHT - PADDING:
-                move_h *= -1
-
-            # UPDATE
-            w += move_w
-            h += move_h
-
-            label = f'{w}, {h}'
-            font = pygame.font.Font('freesansbold.ttf', 24)
-            TextLabel = font.render(str(label), True, (0,0,0), (255,255,255))
-            TextRect = TextLabel.get_rect(center=(WINDOW_WIDTH//2, 45))  
-        
-            WINDOW.blit(TextLabel, TextRect)
-            pygame.draw.circle(WINDOW, c, (w,h), 10)
-            
-            #pygame.display.update()
-            pygame.display.flip()
-            clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
- ```
-
-
-
-
-# Creating a interactive bar
-
-Let's begin by drawing a rectangle. In order to make the rectangle interactive, we will need to adjust the width of the rectangle before we refresh the shape drawn. This means that to hold the value of the width of the rectangle, we will use a variable instead of hardcoding a value.
-
-```python 
-
-
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-
-    w, h = WINDOW_WIDTH//2, 50 # Absolute
-
-    while run :
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_a:
-                    w += 5
-                elif event.key == pygame.K_s:
-                    w -= 5
-                print(w)
-
-
-        rectangle1 = pygame.Rect(10, 30, w, h) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
-        
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
-```
-# Percentage
-We are able to create adjust the width with absolute values. Can we do better with percentage? 
-
-```python
-
-# Creating shapes
-
-import pygame
-
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
-
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-
-    w, h = WINDOW_WIDTH//2, 50 # Percentage
-
-    min_w = 0 
-    max_w = WINDOW_WIDTH//3*2
-
-    percentage = 50
-
-    while run :
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_a:
-                    if percentage + 5 <= 100:
-                        percentage += 5
-                elif event.key == pygame.K_s:
-                    if percentage - 5 >= 0:
-                        percentage -= 5
-                print(percentage)
-
-        w = int(percentage / 100 * max_w)
-        rectangle1 = pygame.Rect(10, 30, w, h) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
-        
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
-```
-# Adding the border
-The next step is to add a border. We should add it on top of our existing bar so the code to create the bar will appear after
-```python
-        rectangle2 = pygame.Rect(10, 30, max_w, h) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, BLACK, rectangle2, 1)
+# Refresh the screen to show the rectangle
+pygame.display.flip()
 ```
 
+4. Set up an event loop to respond to user input:
+
 ```python
+# Set up an event loop to respond to user input
+while True:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            pygame.quit()
+            sys.exit()
 
-# Creating shapes
+        # Increase or decrease the width of the rectangle in response to user input
+        elif event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_LEFT:
+                rect_width -= 10
+            elif event.key == pygame.K_RIGHT:
+                rect_width += 10
+```
 
+5. Update the rectangle width and refresh the screen in response to user input:
+
+```python
+    # Update the rectangle width and refresh the screen
+    pygame.draw.rect(screen, rect_color, (rect_x, rect_y, rect_width, 50))
+    pygame.display.flip()
+```
+
+By using a variable to hold the value of the rectangle's width, we can easily adjust the shape in response to user input. For example, when the user presses the left arrow key, the rectangle's width will decrease by 10 pixels, and when they press the right arrow key, the width will increase by 10 pixels.
+
+### Activity
+
+Write a pygame code using the above
+
+## 3.2 Percentage
+
+We are able to create adjust the width with absolute values. Can we do better with percentage?
+
+1. Import the Pygame library and initialize the game:
+
+```python
 import pygame
 
-# Game Setup
-WINDOW_WIDTH = 400
-WINDOW_HEIGHT = 300
+pygame.init()
 
-RED = (255, 0, 0)
-GREEN = (0, 255, 0)
-BLUE = (0, 0, 255)
-BLACK = (0,0,0)
-
-# The main game loop
-
-def main():
-    
-    clock = pygame.time.Clock()
-    pygame.init()
-    WINDOW = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    BACKGROUND = (255, 255, 255)    
-    PADDING = 20
-
-    run = True
-
-    w, h = WINDOW_WIDTH//2, 50 # Percentage 
-
-    # Add Border
-    min_w = 0 
-    max_w = WINDOW_WIDTH//3*2
-
-    percentage = 50
-
-    while run :
-        WINDOW.fill(BACKGROUND)
-        # Get inputs
-        for event in pygame.event.get() :
-            if event.type == pygame.KEYDOWN:
-                if event.key == pygame.K_a:
-                    if percentage + 5 <= 100:
-                        percentage += 5
-                elif event.key == pygame.K_s:
-                    if percentage - 5 >= 0:
-                        percentage -= 5
-                print(percentage)
-
-        w = int(percentage / 100 * max_w)
-        rectangle1 = pygame.Rect(10, 30, w, h) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, RED, rectangle1)
-        rectangle2 = pygame.Rect(10, 30, max_w, h) # Rect(left, top, width, height)
-        pygame.draw.rect(WINDOW, BLACK, rectangle2, 1)
-        
-        pygame.display.flip()
-        clock.tick(60)
-
-if __name__ == "__main__":
-    main()
-
+# Create a display window
+screen_width = 640
+screen_height = 480
+screen = pygame.display.set_mode((screen_width, screen_height))
 ```
+
+2. Define the variables for the rectangle as percentages of the screen width:
+
+```python
+# Set the initial width of the rectangle as a percentage of the screen width
+rect_width_pct = 0.2
+rect_width = int(screen_width * rect_width_pct)
+
+# Set the position of the rectangle on the screen as percentages of the screen height and width
+rect_x_pct = 0.2
+rect_x = int(screen_width * rect_x_pct)
+rect_y_pct = 0.2
+rect_y = int(screen_height * rect_y_pct)
+
+# Define the color of the rectangle
+rect_color = (255, 255, 255)
+```
+
+3. Draw the rectangle on the screen:
+
+```python
+# Draw the rectangle on the screen
+pygame.draw.rect(screen, rect_color, (rect_x, rect_y, rect_width, int(screen_height * 0.1)))
+
+# Refresh the screen to show the rectangle
+pygame.display.flip()
+```
+
+4. Set up an event loop to respond to user input:
+
+```python
+# Set up an event loop to respond to user input
+while True:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            pygame.quit()
+            sys.exit()
+
+        # Increase or decrease the width of the rectangle in response to user input
+        elif event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_LEFT:
+                rect_width_pct -= 0.02
+            elif event.key == pygame.K_RIGHT:
+                rect_width_pct += 0.02
+            rect_width = int(screen_width * rect_width_pct)
+```
+
+5. Update the rectangle width and refresh the screen in response to user input:
+
+```python
+    # Update the rectangle width and refresh the screen
+    pygame.draw.rect(screen, rect_color, (rect_x, rect_y, rect_width, int(screen_height * 0.1)))
+    pygame.display.flip()
+```
+
+By using a variable to hold the percentage value of the rectangle's width, we can easily adjust the shape in response to user input as a proportion of the screen width. For example, when the user presses the left arrow key, the rectangle's width will decrease by 2% of the screen width, and when they press the right arrow key, the width will increase by 2% of the screen width.
+
+# 3.3 Adding the border
+
+Adding a border to a rectangle in Pygame involves drawing two rectangles on the screen: one for the border and one for the rectangle itself.
+
+To draw the border, we first need to calculate its dimensions based on the dimensions of the rectangle. We do this by adding the thickness of the border to both the width and height of the rectangle. For example, if the rectangle has a width of 100 pixels and the border thickness is 2 pixels, then the width of the border rectangle will be 104 pixels.
+
+Once we have the dimensions of the border rectangle, we can draw it using the pygame.draw.rect() function. We pass the function the color of the border, the dimensions of the border rectangle, and the thickness of the border.
+
+Next, we draw the actual rectangle on top of the border. We pass the function the color of the rectangle and the dimensions of the rectangle without the border thickness.
+
+To ensure that the border appears around the rectangle, we draw the border rectangle before we draw the rectangle itself.
+
+Calculate the dimensions of the border rectangle and then draw the border using pygame.draw.rect() with the border_color variable, border_thickness variable, and the adjusted dimensions of the border rectangle. We draw the border rectangle first and then draw the actual rectangle on top of it using the rect_color variable and the original dimensions of the rectangle.
+
+```python
+import pygame
+import sys
+
+pygame.init()
+
+# Create a display window
+screen_width = 640
+screen_height = 480
+screen = pygame.display.set_mode((screen_width, screen_height))
+
+# Set the initial width of the rectangle as a percentage of the screen width
+rect_width_pct = 0.2
+rect_width = int(screen_width * rect_width_pct)
+
+# Set the position of the rectangle on the screen as percentages of the screen height and width
+rect_x_pct = 0.2
+rect_x = int(screen_width * rect_x_pct)
+rect_y_pct = 0.2
+rect_y = int(screen_height * rect_y_pct)
+
+# Define the color of the rectangle and border
+rect_color = (255, 255, 255)
+border_color = (0, 0, 0)
+
+# Define the thickness of the border
+border_thickness = 2
+
+# Draw the rectangle and border on the screen
+pygame.draw.rect(screen, border_color, (rect_x - border_thickness, rect_y - border_thickness, rect_width + border_thickness * 2, int(screen_height * 0.1) + border_thickness * 2))
+pygame.draw.rect(screen, rect_color, (rect_x, rect_y, rect_width, int(screen_height * 0.1)))
+
+# Refresh the screen to show the rectangle
+pygame.display.flip()
+
+# Set up an event loop to respond to user input
+while True:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            pygame.quit()
+            sys.exit()
+
+        # Increase or decrease the width of the rectangle in response to user input
+        elif event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_LEFT:
+                rect_width_pct -= 0.02
+            elif event.key == pygame.K_RIGHT:
+                rect_width_pct += 0.02
+            rect_width = int(screen_width * rect_width_pct)
+
+        # Draw the rectangle and border with the updated width and refresh the screen
+        pygame.draw.rect(screen, border_color, (rect_x - border_thickness, rect_y - border_thickness, rect_width + border_thickness * 2, int(screen_height * 0.1) + border_thickness * 2))
+        pygame.draw.rect(screen, rect_color, (rect_x, rect_y, rect_width, int(screen_height * 0.1)))
+        pygame.display.flip()
+```
+
+# 4. Review Question
+
+## Question 1
+
+What is Pygame?
+
+<ol type="a">
+<li>A programming language
+<li>A game development library for Python
+<li>A video game console
+<li>A type of game engine
+</ol>
+<details>
+  <summary>Answer</summary>
+  B. Pygame is a game development library for Python that provides functionality for creating games and other multimedia applications.
+  </details>
+
+---
+
+## Question 2
+
+Which Pygame function is used to draw a rectangle?
+
+<ol type="a">
+<li>pygame.draw.line()
+<li>pygame.draw.circle()
+<li>pygame.draw.rect()
+<li>pygame.draw.polygon()
+</ol>
+<details>
+  <summary>Answer</summary>
+  C. The pygame.draw.rect() function is used to draw a rectangle in Pygame.
+  </details>
+
+---
+
+## Question 3
+
+What is the purpose of using variables instead of hardcoding values in Pygame?
+
+<ol type="a">
+<li>To make the code easier to read and understand
+<li>To make the code more efficient and faster
+<li>To make the code more flexible and adaptable
+<li>To prevent errors from occurring in the code
+</ol>
+<details>
+  <summary>Answer</summary>
+  C. Using variables instead of hardcoding values in Pygame makes the code more flexible and adaptable because the values can be easily changed without having to modify the code itself.
+  </details>
+
+---
+
+## Question 4
+
+How do you add a border to a rectangle in Pygame?
+
+<ol type="a">
+<li>By drawing two rectangles, one for the border and one for the rectangle itself
+<li>By using the pygame.draw.border() function
+<li>By adjusting the color and thickness parameters of the pygame.draw.rect() function
+<li>By using the pygame.draw.line() function to draw lines around the rectangle
+</ol>
+<details>
+  <summary>Answer</summary>
+   A. To add a border to a rectangle in Pygame, you need to draw two rectangles: one for the border and one for the rectangle itself.
+  </details>
+
+---
+
+## Question 5
+
+What does pygame.display.flip() do in Pygame?
+
+<ol type="a">
+<li>Closes the Pygame window
+<li>Refreshes the Pygame window to display any changes made to the screen
+<li>Plays a sound effect in the Pygame window
+<li>Resets the Pygame window to its default state
+</ol>
+<details>
+  <summary>Answer</summary>
+B. The pygame.display.flip()
+
+Explantion
+function refreshes the Pygame window to display any changes made to the screen. This is necessary to update the screen after drawing shapes or making other changes to the display.
+
+  </details>
+
+# 5. Mini Project - Growing Circle
+
+Enhance the code above by trying the following;
+
+- Use a Circle instead of Rectangle
+- Draw multiple circles with different positions, sizes, colors, and borders to create a more complex image or animation.
+- Use loops and variables to create a pattern or grid of circles on the screen.
