@@ -22,7 +22,7 @@
 
 ## 2.1 Setting up the Pygame Window
 
-Let's recap by running a sample code using Python pygame in the previous lesson. Copy the code below and run it in your Visual Studio Code. Explain the code below with your instructor.
+Let's recap by running a sample code using Python pygame in the previous lesson.
 
 ### Sample Code
 
@@ -50,6 +50,33 @@ while True :
     WINDOW.fill(BACKGROUND)
     pygame.display.update()
 ```
+
+## 2.2 Mini Refresher
+
+```python
+    for event in pygame.event.get() :
+      if event.type == pygame.KEYDOWN:
+          if event.key == pygame.K_a:
+            r = 255
+          if event.key == pygame.K_z:
+            r = 0
+          if event.key == pygame.K_s:
+            g = 255
+          if event.key == pygame.K_x:
+            g = 0
+          if event.key == pygame.K_d:
+            b = 255
+          if event.key == pygame.K_c:
+            b = 0
+```
+
+To check your understanding of Pygame mechanics, here are some questions
+
+- What happens when a KEYDOWN event is detected??
+- What is the purpose of setting "g" to 255?
+- How is "g" set to 0?
+- What happens when the pygame.K_d constant is detected?
+- How does setting "b" to 255 affect the program?
 
 # 3. Pygame Text Objects
 
