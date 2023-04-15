@@ -428,16 +428,15 @@ if __name__ == "__main__":
     main()
 ```
 
-## 3.x Activity
+## 3.5 Activity
 
 Now, its your turn to add the functionality. Here's the user requirements
 
-1. As a user, I want to know the location of my text within the screen
-   -- Help me add in a way to see my w & h whenever I move my text
-2. As a user, I want to change my background color while still able to move my text
-   -- Everything should change together
-3. As a user, I want to be able to change my text mid-way if I don't like it
-   -- Could I cycle through the alphabets instead of O
+| User Story                                                                                                                                                                                                                                     | Description                                                                                                                                                                                                    |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As a user, I want to be able to see the exact location of my text on the screen and its dimensions (width and height) as I move it, so that I can better position and align my text.                                                           | To implement this, you could add a visual overlay or a tooltip that displays the coordinates and dimensions of the text as the user moves it around.                                                           |
+| As a user, I want to be able to change the background color of my text while I'm moving it, so that I can see how it looks against different backgrounds. Additionally, I want the text color to update automatically to ensure good contrast. | To implement this, you could add a color picker tool that allows the user to select a new background color. You can then update the text color to ensure that it contrasts well with the new background color. |
+| As a user, I want to be able to cycle through the alphabet characters when I'm editing my text, instead of only having the option to change it to the letter "O".                                                                              | To implement this, you could add a dropdown menu or                                                                                                                                                            |
 
 # 4. Review Questions
 
@@ -545,4 +544,4 @@ c. Pygame.display.set_mode()
 Great job! Let's make some improvements to our color picker.
 Our color picker can change the colors along a gradient. Instead of looking at the console, can we display the r,g,b on the screen itself? Even better, I can move the r,g,b values around the screen. In a nutshell, I want the best of both worlds.
 
-[Raw Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L2/bonus_1.py)
+[Replit Code](https://replit.com/@tlcDataScience/ColorPickerV2#main.py)
