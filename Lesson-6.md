@@ -22,14 +22,39 @@ _Display of Digital Scoreboard when score is 10-4_
 
 # 1. Objective
 
-- Development Strategy:
-  Project - Scoreboard v2 with a visual power scale
+- User Requirements
+- Development Guide
 
 # 2. User Guide
 
-## 2.1 Description
+This is a simple program that implements a scoreboard for two players in a game. It uses the Pygame library for graphics and input handling.
 
-This Python code is emulate a digital scoreboard for 2 players. User will be able to keep track of the 2 players by entering the input via the keyboard buttons. A visual power scale is included to show have a visual indicator of which team is winning.
+The program initializes some constants such as the width and height of the screen, and the background color. It also defines a Scoreboard class that is used to display the scores for each player, as well as the bar that represents the relative scores of each player.
+
+The main loop of the program updates the scores of the players based on keyboard input, and displays the scoreboard using the Scoreboard class. It also handles quitting the game using the space key.
+
+Overall, the program is a simple example of using Pygame to create a graphical interface for a game or application.
+
+## 2.1 User Stories
+
+| User Story                                               | Acceptance Criteria                                                                                                                                                                                     |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As a player, I want to increase my score.                | 1. Press the "A" key to increase player 1's score. <br> 2. Press the "S" key to increase player 2's score.                                                                                              |
+| As a player, I want to decrease my score.                | 1. Press the "Z" key to decrease player 1's score. <br> 2. Press the "X" key to decrease player 2's score.                                                                                              |
+| As a player, I want to reset the scores to zero.         | 1. Press the "R" key to reset the scores of both players to zero.                                                                                                                                       |
+| As a player, I want to see my score displayed on screen. | 1. The score of each player should be displayed on the screen. <br> 2. The score of player 1 should be displayed on the left side. <br> 3. The score of player 2 should be displayed on the right side. |
+| As a player, I want to exit the game.                    | 1. Press the "SPACE" key to exit the game.                                                                                                                                                              |
+|                                                          |
+
+## 2.2 Personas
+
+### 2.2.1 Persona 1: Scorekeeper Sam
+
+**Background:** Sam is a volunteer scorekeeper who helps out at local basketball games. He is responsible for keeping track of the score and updating the scoreboard during the game. Sam wants a digital scoreboard that is easy to operate and can be updated quickly during the game.
+
+**Goals:** Sam wants a digital scoreboard that is easy to operate and can be updated quickly during the game. He wants to be able to update the score for both teams with just a few button presses and display the current score for the audience to see.
+
+**Challenges:** Sam has limited experience with technology and wants a scoreboard that is easy to use and does not require a lot of technical expertise to operate. He also wants a scoreboard that is reliable and can withstand the rigors of a basketball game.
 
 # 3. Developer Guide
 
@@ -78,17 +103,16 @@ for event in pygame.event.get():
 
 # 3.5 Full Code
 
-[Sample Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L6/main.py)
+[Replit Code](https://replit.com/@tlcDataScience/L6-InteractiveDigitalScoreboard)
 
 # 4. Enhancement
 
 ## Additional Features
 
-- As a user, I want to be able to select different themes (at least 2) - not color but different bar graphs
-- As a user, I want to display past winnings - history records
+- As a user, I want to be able to select different themes (at least 2)
+  - not color but different bar graphs. Instead of stacked bar graph, have them as separate.
+    "M" key
 
 _When the student has additional time_
 
-[First Feature](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L6/bonus_1.py)
-
-[Second Feature](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L6/bonus_2.py)
+[Replit Code](https://replit.com/@tlcDataScience/L6-InteractiveDigitalScoreboard-Enhance#main.py)
