@@ -1,6 +1,9 @@
-## Step up Guide
+## Side Guide
 
 **[Set up](https://github.com/tlcDataScience/pygame-learning/wiki/Lesson-0)**
+
+**[Tips](https://github.com/tlcDataScience/pygame-learning/wiki/Tips)**
+
 
 ## Lesson Guides
 
