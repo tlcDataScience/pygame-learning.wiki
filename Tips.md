@@ -18,3 +18,54 @@
 
 
 # Common Syntax 
+
+1. Importing Pygame: To use Pygame, you need to import it at the beginning of your code. You can use the following syntax:
+```python
+import pygame
+```
+
+2. Initializing Pygame: Before using any Pygame functions, you need to initialize Pygame. You can use the following syntax:
+```python
+pygame.init()
+```
+
+3. Creating a window: To create a window, you can use the following syntax:
+```python
+screen_width = 640
+screen_height = 480
+screen = pygame.display.set_mode((screen_width, screen_height))
+```
+This creates a window with a width of 640 pixels and a height of 480 pixels.
+
+4. Setting the window caption: To set the window caption, you can use the following syntax:
+```python
+pygame.display.set_caption("My Pygame")
+```
+This sets the window caption to "My Pygame".
+
+5. Handling events: To handle events such as keyboard and mouse input, you can use the following syntax:
+```python
+for event in pygame.event.get():
+    if event.type == pygame.QUIT:
+        pygame.quit()
+        sys.exit()
+```
+This handles the "QUIT" event, which occurs when the user clicks the close button on the window.
+
+6. Loading images: To load an image, you can use the following syntax:
+```python
+image = pygame.image.load("my_image.png")
+```
+This loads an image called "my_image.png".
+
+7. Drawing images: To draw an image on the screen, you can use the following syntax:
+```python
+screen.blit(image, (x, y))
+```
+This draws the image at position (x,y) on the screen
+
+8. Updating the display: To update the display, you can use the following syntax:
+```python
+pygame.display.update()
+```
+This updates the entire display.
