@@ -10,7 +10,7 @@
 # 1. Objective
 
 - Development Strategy
-- Countdown Transition
+- Creating a Project
 
 # 2. User Requirements
 
