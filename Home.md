@@ -20,20 +20,20 @@ We utilize a combination of mini-projects and projects to enable students to del
 
 # Pygame Learning Outline
 
-| Lesson | Topic                             | Review Questions Available |
-| :----- | :-------------------------------- | :------------------------- |
-| 1      | Pygame Basics and Keyboard Inputs | Yes                        |
-| 2      | Pygame Input and Text             | Yes                        |
-| 3      | Project                           | No                         |
-| 4      | Pygame Draw                       | Yes                        |
-| 5      | Pygame Images                     | Yes                        |
-| 6      | Project                           | No                         |
-| 7      | Creating Interactive Objects      | Yes                        |
-| 8      | Creating Transition States        | Yes                        |
-| 9      | Project                           | No                         |
-| 10     | Creating Menu Navigation          | Yes                        |
-| 11     | Creating Timer Screen             | Yes                        |
-| 12     | Project                           | No                         |
+| Lesson | Topic                                        | Review Questions Available |
+| :----- | :------------------------------------------- | :------------------------- |
+| 1      | Pygame Basics and Keyboard Inputs            | Yes                        |
+| 2      | Pygame Input and Text                        | Yes                        |
+| 3      | Project                                      | No                         |
+| 4      | Pygame Draw                                  | Yes                        |
+| 5      | Pygame Images                                | Yes                        |
+| 6      | Project                                      | No                         |
+| 7      | Creating Interactive Objects                 | Yes                        |
+| 8      | Creating Transition States / Menu Navigation | Yes                        |
+| 9      | Project                                      | No                         |
+| 10     | Project - Growing Sphere                     | No                         |
+| 11     | Project - Falling Drops                      | No                         |
+| 12     | Project - Snake                              | No                         |
 
 ---
 
@@ -91,17 +91,20 @@ We utilize a combination of mini-projects and projects to enable students to del
 - Development Plan
 - Digital Scoreboard + Image + Transition
 
-## Lesson 10 - Creating Menu Navigation
+## Lesson 10 - Guided Project - Growing Sphere
 
-- Text box Input
-- Mini Project:
+- Project Context
+- Project Requirements
+- Project Concepts
 
-## Lesson 11 - Creating Timer Screen
+## Lesson 11 - Guided Project - Falling Drops
 
-- Creating a countdown
-- Mini Project:
+- Project Context
+- Project Requirements
+- Project Concepts
 
-## Lesson 12 - Project
+## Lesson 12 - Guided Project - Snake
 
-- Development Plan
-- Countdown Transition
+- Project Context
+- Project Requirements
+- Project Concepts
