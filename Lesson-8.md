@@ -315,8 +315,38 @@ Explanation: The draw() method in a Pygame transition state class is typically u
 
 In this project, you will learn how to enhance your game with additional features using Pygame and transition states in an object-oriented programming (OOP) style. The new features you will implement are a scoreboard and a gallery, which can be navigated to using the toggle feature.
 
-Using Pygame, you will create separate classes for the different game states, including the start screen, game screen, game over screen, scoreboard screen, and gallery screen.]
+Using Pygame, you will create separate classes for the different game states, including the `start screen`, `game screen`, game over screen, `scoreboard screen`, and `gallery screen`.
 
 In addition to the basic game states, you will also create a Scoreboard class and a Gallery class. The Scoreboard class will keep track of the player's score and display it on the screen. The Gallery class will display images or animations related to the game, such as character or background art.
 
 To navigate to the scoreboard or gallery, you will add specific key or button triggers to the game. For example, pressing the "s" key might transition to the scoreboard screen, while pressing the "g" key might transition to the gallery screen. You can use Pygame's built-in functions and classes to handle these elements and enhance the overall gameplay experience.
+
+# 5.1 User Stories
+
+| User Story                                                                                    | Acceptance Criteria                                                                                                                                                                                                              |
+| --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As a player, I want to see my score displayed on the screen during the game.                  | 1. The score should be displayed in a visible location on the screen. <br> 2. The score should increase by one point for every successful action. <br> 3. The score should not decrease if the player fails an action.           |
+| As a player, I want to be able to access a scoreboard to view my high score.                  | 1. Pressing the "s" key should transition the game to the scoreboard screen. <br> 2. The scoreboard should display the player's high score. <br> 3. The scoreboard should have a button to return to the game.                   |
+| As a player, I want to be able to access a gallery to view game-related images or animations. | 1. Pressing the "g" key should transition the game to the gallery screen. <br> 2. The gallery should display a list of images or animations related to the game. <br> 3. The gallery should have a button to return to the game. |
+
+# 5.2 Screens
+
+| Screen            | Description                                                                                                                                              | Class Name         |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
+| Start Screen      | The initial screen that appears when the game is launched. It typically contains a title, instructions, and a button to start the game.                  | `StartScreen`      |
+| Game Screen       | The main screen where the game is played. It displays the game objects, such as the player and enemies, and updates in real-time as the game progresses. | `GameScreen`       |
+| Game Over Screen  | The screen that appears when the game ends. It typically displays the final score and a button to play again or return to the start screen.              | `GameOverScreen`   |
+| Scoreboard Screen | A screen that displays the player's high score and possibly other statistics related to the game.                                                        | `ScoreboardScreen` |
+| Gallery Screen    | A screen that displays game-related images or animations, such as character or background art.                                                           | `GalleryScreen`    |
+
+# 5.3 Guide
+
+_Rough Outline_
+
+1. Create a Gallery class that has a method to load the images or animations and a method to draw them on the screen. You can use Pygame's image module to load the images.
+2. In the method that loads the images, you can store them in a list or dictionary for easy access. You can also resize or scale the images if needed.
+3. In the method that draws the images, you can iterate over the list or dictionary of images and blit them onto the screen surface using Pygame's blit method.
+4. Add a key or button trigger to the game that will transition to the gallery screen. You can use Pygame's event module to detect key presses or button clicks. When the trigger is detected, you should change the current state to the gallery state.
+5. Modify the update and draw methods in each state class to handle the transitions between states. When the current state is the gallery state, you can call the draw method of the Gallery class to display the images on the screen.
+6. Create a Game class that will manage the game loop and the current state. The Game class should have methods to handle events, update the current state, and draw the current state on the screen.
+7. Instantiate the Game class and start the game loop. The game loop should handle events, update the current state, and draw the current state on the screen in each iteration.
