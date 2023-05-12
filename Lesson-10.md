@@ -1,429 +1,122 @@
 # Table of contents
 
-| Content             | Remark                 |
-| ------------------- | ---------------------- |
-| 1. Objective        | ---                    |
-| 2. Recap            | ---                    |
-| 3. Lesson           | ---                    |
-| 4. Review Questions | To check understanding |
-| 5. Mini Project     | Bonus Task             |
+| Content              | Remark |
+| -------------------- | ------ |
+| 1. Objective         | ---    |
+| 2. User Requirements | ---    |
+| 3. Development Guide | ---    |
+| 4. Enhancement       | ---    |
 
 # 1. Objective
 
-- Creating a countdown - Basic Timer
-- Creating a countdown - Advance Timer with different color themes
+- Development Strategy - Agar.io
+- Creating a project
 
-# 2. Recap on Pygame Basics
+# 2. User Requirements
 
-# 3. Creating a timer
+This code is a basic game created using the Pygame library in Python. The game includes a player controlled blob that can move around the screen, a target object that randomly moves around the screen, and collision detection between the two. The objective of the game is to grow the size of the blob by colliding with the target as many times as possible.
 
-## 3.1 Creating a basic timer
+## 2.1 User Stories
 
-## 3.1.1 What is a basic timer?
+| User Story                                                                                                                              | Acceptance Criteria                                                                                                                                                 |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As a player, I want to move the blob left when I press the 'a' key on the keyboard, so that I can avoid obstacles and collect targets.  | The blob moves left by decreasing its x position by half its radius when the 'a' key is pressed, and it stops moving when it reaches the left edge of the screen.   |
+| As a player, I want to move the blob right when I press the 'd' key on the keyboard, so that I can avoid obstacles and collect targets. | The blob moves right by increasing its x position by half its radius when the 'd' key is pressed, and it stops moving when it reaches the right edge of the screen. |
+| As a player, I want to move the blob up when I press the 'w' key on the keyboard, so that I can avoid obstacles and collect targets.    | The blob moves up by decreasing its y position by half its radius when the 'w' key is pressed, and it stops moving when it reaches the top edge of the screen.      |
+| As a player, I want to move the blob down when I press the 's' key on the keyboard, so that I can avoid obstacles and collect targets.  | The blob moves down by increasing its y position by half its radius when the 's' key is pressed, and it stops moving when it reaches the bottom edge of the screen. |
+| As a player, I want the blob to grow when it collides with a target, so that I can reach a larger size and score more points.           | When the blob collides with a target, the target disappears and a new random target appears on the screen, and the blob's radius increases by 10.                   |
+| As a player, I want to see my current size displayed on the screen, so that I can track my progress.                                    | The current size of the blob is displayed in the top left corner of the screen, and it updates in real time as the blob grows.                                      |
+| As a player, I want to be able to quit the game by pressing the 'q' key on the keyboard, so that I can stop playing.                    | When the 'q' key is pressed, the game window closes and the program exits.                                                                                          |
 
-## 3.1.2 Step-by-step guide
+## 2.2 Personas
 
-Here is a step-by-step guide to create the timer:
+### 2.2.1 Persona 1: Software Intern
 
-1. Import Pygame: Add the following line at the beginning of your script to import Pygame:
+**Name:** Alex
 
-```python
-import pygame
-```
+**Age:** 25
 
-2. Initialize Pygame: Before using Pygame, you need to initialize it by adding the following code:
+**Occupation:** Software Developer Intern
 
-```python
-pygame.init()
-screen = pygame.display.set_mode((400, 300))
-pygame.display.set_caption("Timer")
-```
+**Background:**
 
-3. Define variables: Define the timer duration and start time:
+Alex is a software developer Intern who works remotely. As a work-from-home employee, he spends most of his time sitting in front of his computer. He likes to take breaks every few hours to refresh his mind and stretch his body. He is always looking for simple and entertaining games to play during his breaks.
 
-```python
-duration = 10
-start_time = pygame.time.get_ticks()
-```
+**Goals:**
 
-4. Create a font: You will use this font to display the timer on the screen:
+- To have fun and relax during breaks.
+- To improve his hand-eye coordination.
 
-```python
-font = pygame.font.Font(None, 36)
-```
+**Challenges:**
 
-5. Main loop: This is the main loop that will run until the timer runs out. Add the following code:
+Limited time to play games.
+Wants games that can be played quickly and easily.
 
-```python
-running = True
-while running:
-    for event in pygame.event.get():
-        if event.type == pygame.QUIT:
-            running = False
+**How the game meets the persona's needs:**
 
-    elapsed_time = (pygame.time.get_ticks() - start_time) / 1000
-    remaining_time = duration - elapsed_time
+- The game is simple and easy to understand, making it quick to start and play.
+- The game requires hand-eye coordination, helping Alex to improve his skills.
+- The game can be played in short bursts, making it perfect for Alex's limited break time.
+- The game is entertaining and helps Alex relax during his breaks.
 
-    text = font.render("Time remaining: " + str(int(remaining_time)), True, (255, 0, 0))
-    screen.blit(text, (100, 100))
+# 3. Development Guide
 
-    pygame.display.update()
-```
+## 3.1 Screen
 
-6. End the timer: After the timer runs out, add the following code to end the timer:
+The screen will be a full-screen window with a black background. In the center of the screen, there will be a red circle representing the player's blob, which will grow in size as the player collects targets. The targets will be green circles that appear randomly on the screen. In the upper-left corner of the screen, there will be a white box displaying the size of the player's blob in real-time. The game can be quit by pressing the 'q' key. The player will move the blob using the 'w', 'a', 's', and 'd' keys on the keyboard.
 
-```python
-if remaining_time <= 0:
-    running = False
-```
+## 3.2 Behaviour
 
-7. Quit Pygame: Finall,y add the following line to quit Pygame:
+The code represents a simple game where the player controls a red circle (the "blob") with arrow keys on their keyboard. The objective of the game is to touch a green circle (the "target") with the blob, which will cause the blob to grow in size. The target will then randomly relocate somewhere else on the screen, and the player must move the blob to touch it again to continue growing.
 
-```python
-pygame.quit()
-```
+The player can quit the game at any time by pressing the "q" key on their keyboard. Additionally, the player can move the blob left, right, up, or down using the arrow keys. The blob will not move past the edges of the screen, which are marked by a small padding around the perimeter.
 
-This should create a timer in Pygame that counts down from the specified duration and displays the remaining time in red on the screen. You can adjust the duration, screen
+The game is rendered using the Pygame library in Python, with the size of the window dynamically set based on the size of the user's screen. The game loop is set to run at 60 frames per second, and the clock.tick(60) function is called to ensure that the game runs smoothly.
 
-## 3.2 Creating an advance timer with different color themes
+The user interface of the game includes a label in the top left corner of the screen that displays the current size of the blob. When the blob collides with the target, the target will randomly relocate to a new location on the screen, and the size of the blob will increase. If the blob collides with the edge of the screen or any other objects, nothing will happen.
 
-## 3.2.1 What is an advance timer?
+## 3.3 Concepts
 
-## 3.2.2 Step-by-step guide
+The coding concepts needed for this game include:
 
-Step-by-Step Guide:
+1.  **Pygame library:**
 
-1. Import the pygame library.
+    Pygame is a set of Python modules designed for writing video games. It provides functionality for graphics, sound, user input, and timing.
 
-```python
-import pygame
-```
+2.  **Object-oriented programming:**
 
-2. Initialize Pygame using pygame.init().
+    The game is built using object-oriented programming (OOP) concepts. OOP allows us to create classes, which act as blueprints for creating objects. Each object has its own properties (attributes) and actions (methods).
 
-```python
-pygame.init()
-```
+3.  **Random module:**
 
-3. Define the screen size and title using screen = pygame.display.set_mode((400, 300)) and pygame.display.set_caption("Pygame Timer").
+    The game uses the random module to generate random positions for the target.
 
-```python
-screen = pygame.display.set_mode((400, 300))
-pygame.display.set_caption("Pygame Timer")
-```
+4.  **Event handling:**
 
-4. Define the timer font using timer_font = pygame.font.Font(None, 36).
+    The game handles events such as key presses using the Pygame event loop. The event loop listens for events and responds accordingly.
 
-```python
-timer_font = pygame.font.Font(None, 36)
-```
+5.  **Collision detection:**
 
-5. Define color themes using a dictionary, themes = {"red": (255, 0, 0), "green": (0, 255, 0), "blue": (0, 0, 255)}.
+    The game detects collisions between the player blob and the target using a simple distance formula. 6. **Rendering:** The game renders graphics to the screen using Pygame's rendering functions.
 
-```python
-themes = {
-    "red": (255, 0, 0),
-    "green": (0, 255, 0),
-    "blue": (0, 0, 255)
-}
-```
+6.  **Control flow:**
 
-6. Set the default theme using theme = "red".
+    The game uses control flow statements such as if-else statements to control the logic of the game.
 
-```python
-theme = "red"
-```
+## 3.4 Code
 
-7. Set the timer duration in seconds using duration = 10.
+[Replit Code V1](https://replit.com/@tlcDataScience/AgarioV1#main.py)
 
-```python
-duration = 10
-```
+# 4. Enhancement
 
-8. Set the start time using start_time = pygame.time.get_ticks().
+| User Story                                                                                                   | Acceptance Criteria                                                                                                                                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As a player, I want to be able to move my blob continuously, so that I can explore the game world with ease. | 1. The blob can move continuously in any direction without stopping. <br> 2. The blob should not move outside the game window. <br> 3. The player should be able to move the blob using either the arrow keys or the 'w', 'a', 's', and 'd' keys. |
 
-```python
-start_time = pygame.time.get_ticks()
-```
+[Replit Code V2](https://replit.com/@tlcDataScience/AgarioV2#main.py)
 
-9. Start the game loop using while running:.
+| User Story                                                                               | Acceptance Criteria                                  |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| As a player, I want to be able to have bombs around the map to make it more challenging. | 1. It will be gameover when colliding with the blob. |
 
-```python
-running = True
-while running:
-```
-
-10. Handle events using `for event
-
-```python
-
-    for event in pygame.event.get():
-        if event.type == pygame.QUIT:
-            running = False
-```
-
-11. Within the handler, it is able to change the theme by pressing "r" for red, "g" for green, or "b" for blue on your keyboard.
-
-```python
-        # Check for key events to switch themes
-        if event.type == pygame.KEYDOWN:
-            if event.unicode == "r":
-                theme = "red"
-            elif event.unicode == "g":
-                theme = "green"
-            elif event.unicode == "b":
-                theme = "blue"
-```
-
-12. Main logic for the timer
-
-```python
-
-        # Check for key events to switch themes
-        if event.type == pygame.KEYDOWN:
-            if event.unicode == "r":
-                theme = "red"
-            elif event.unicode == "g":
-                theme = "green"
-            elif event.unicode == "b":
-                theme = "blue"
-
-    # Clear the screen
-    screen.fill((255, 255, 255))
-
-    # Calculate the time remaining
-    time_remaining = duration - (pygame.time.get_ticks() - start_time) / 1000
-
-    # Render the timer text
-    timer_text = timer_font.render(str(time_remaining), True, themes[theme])
-    timer_rect = timer_text.get_rect()
-    timer_rect.center = (200, 150)
-
-    # Draw the timer
-    screen.blit(timer_text, timer_rect)
-
-    # Update the display
-    pygame.display.update()
-```
-
-13. End the timer: After the timer runs out, add the following code to end the timer:
-
-```python
-    if time_remaining <= 0:
-        running = False
-```
-
-# Advance Timer with input
-
-Here is a step-by-step guide to create the timer:
-
-1. Import the Pygame module:
-
-```python
-import pygame
-```
-
-2. Initialise Pygame:
-
-```python
-pygame.init()
-```
-
-3. Set the size of the window:
-
-```python
-window_size = (400, 300)
-```
-
-4. Create the window:
-
-```python
-screen = pygame.display.set_mode(window_size)
-```
-
-5. Set the font for the timer:
-
-```python
-font = pygame.font.Font(None, 36)
-```
-
-6. Define the Timer class:
-
-```python
-class Timer:
-    def __init__(self, initial_value):
-        # Convert the initial value from seconds to milliseconds
-        self.initial_value = initial_value * 1000
-        self.start_time = pygame.time.get_ticks()
-
-    # Method to update the timer value
-    def update(self):
-        elapsed_time = pygame.time.get_ticks() - self.start_time
-        return self.initial_value - elapsed_time
-
-    # Method to display the timer on the screen
-    def display(self, screen):
-        timer_text = font.render(str(self.update() // 1000), True, (0, 0, 0))
-        screen.blit(timer_text, (150, 150))
-```
-
-7. Get the initial value for the timer from the user:
-
-```python
-initial_value = int(input("Enter the initial value for the timer (in seconds): "))
-```
-
-8. Create an instance of the Timer class:
-
-```python
-timer = Timer(initial_value)
-```
-
-9. Start the game loop:
-
-```python
-running = True
-while running:
-    # Handle events
-    for event in pygame.event.get():
-        if event.type == pygame.QUIT:
-            running = False
-
-    # Check if the timer has reached 0
-    if timer.update() <= 0:
-        running = False
-
-    # Display the timer
-    timer.display(screen)
-
-    pygame.display.update()
-```
-
-10. Quit Pygame:
-
-```python
-pygame.quit()
-```
-
-# Review Question
-
-```python
-import pygame
-
-# Initialize Pygame and create a display window
-pygame.init()
-screen = pygame.display.set_mode((400, 300))
-pygame.display.set_caption("Timer")
-
-# Set the duration of the timer and get the start time
-duration = 10  # seconds
-start_time = pygame.time.get_ticks()
-
-# Create a font object for displaying the timer
-font = pygame.font.Font(None, 36)
-
-# Main loop that runs until the timer runs out
-running = True
-while running:
-    for event in pygame.event.get():
-        if event.type == pygame.QUIT:
-            running = False
-
-    # Calculate the elapsed time and remaining time on the timer
-    elapsed_time = (pygame.time.get_ticks() - start_time) / 1000  # convert to seconds
-    remaining_time = duration - elapsed_time
-
-    # Render the updated timer text onto the screen
-    text = font.render("Time remaining: " + str(int(remaining_time)), True, (255, 0, 0))
-    screen.blit(text, (100, 100))
-
-    # Update the display window
-    pygame.display.update()
-
-    # End the timer when the remaining time reaches zero
-    if remaining_time <= 0:
-        running = False
-
-# Quit Pygame when the timer ends
-pygame.quit()
-```
-
-## Question 1
-
-What does the function pygame.time.get_ticks() return in relation to the Pygame timer?
-
-<li>The duration of the timer in milliseconds
-<li>The elapsed time since Pygame was initialized in milliseconds
-<li>The remaining time on the timer in milliseconds
-<li>The time at which the timer will end in milliseconds
-
-</ol>
-<details>
-  <summary>Answer</summary>b) The elapsed time since Pygame was initialized in milliseconds. The get_ticks() function returns the number of milliseconds that have passed since Pygame was initialized. In the context of the Pygame timer, this value is used to calculate the elapsed time since the timer was started.
-</details>
-
----
-
-## Question 2
-
-How is the timer ended in the code for basic timer?
-
-<ol type="a">
-<li>By calling the pygame.quit() function
-<li>By setting running to False when remaining_time is less than or equal to zero
-<li>By calling the pygame.time.get_ticks() function
-<li>By calling the pygame.display.set_caption() function
-</ol>
-<details>
-  <summary>Answer</summary> b) By setting running to False when remaining_time is less than or equal to zero. This stops the main loop and ends the timer.
-</details>
-
----
-
-## Question 3
-
-What is the purpose of the pygame.font.Font() function in the Pygame timer code?
-
-<ol type="a">
-<li>To import a font into Pygame
-<li>To create a font object to display text on the screen
-<li>To set the font size for the timer display
-<li>To specify the font color for the timer display
-</ol>
-<details>
-  <summary>Answer</summary>b) To create a font object to display text on the screen. The pygame.font.Font() function is used to create a font object that can be used to render text on the screen. In the Pygame timer code, this font object is used to display the remaining time in red on the screen.
-</details>
-
----
-
-## Question 4
-
-How is the remaining time on the Pygame timer calculated?
-
-<ol type="a">
-<li>By subtracting the current time from the start time
-<li>By adding the duration to the elapsed time
-<li>By dividing the duration by the elapsed time
-<li>By multiplying the elapsed time by the duration
-</ol>
-<details>
-  <summary>Answer</summary> a) By subtracting the current time from the start time. The remaining time on the Pygame timer is calculated by subtracting the elapsed time (i.e., the difference between the current time and the start time) from the total duration of the timer.
-</details>
-
----
-
-## Question 5
-
-How is the Pygame timer display updated in the code?
-
-<ol type="a">
-<li>By calling the pygame.time.get_ticks() function
-<li>By calling the pygame.display.set_caption() function
-<li>By creating a new Font object for each update
-<li>By rendering the updated text onto the screen surface
-</ol>
-<details>
-  <summary>Answer</summary>d) By rendering the updated text onto the screen surface. The Pygame timer display is updated by rendering the updated text (i.e., the remaining time on the timer) onto the screen surface using the screen.blit() method. This method takes a surface object (in this case, the text object created with the updated remaining time) and adds it to the screen at the specified coordinates.
-</details>
-
-# 5. Mini Project - Toggling between different feature v2
+[Replit Code V3](https://replit.com/@tlcDataScience/AgarioV3#main.py)
