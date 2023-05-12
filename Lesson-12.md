@@ -10,7 +10,7 @@
 # 1. Objective
 
 - Development Strategy
-- Creating a Project
+- Creating a project
 
 # 2. User Requirements
 
