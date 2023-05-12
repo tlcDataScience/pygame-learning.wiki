@@ -14,14 +14,31 @@ Display of Digital Scoreboard when score is 10-4
 
 # 1. Objective
 
-- Development Strategy:
-- Digital Scoreboard + Image + Transition
+- User Requirements
+- Development Guide
 
 # 2. User Requirements
 
-## Description
+## 2.1 User Stories
 
-This Python code is emulate a digital scoreboard for 2 players with an additional power bar at the middle to determine who is winning. User will be able to keep track of the 2 players by entering the input via the keyboard buttons.
+| User Story                                               | Acceptance Criteria                                                                                                                                                                                     |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As a player, I want to increase my score.                | 1. Press the "A" key to increase player 1's score. <br> 2. Press the "S" key to increase player 2's score.                                                                                              |
+| As a player, I want to decrease my score.                | 1. Press the "Z" key to decrease player 1's score. <br> 2. Press the "X" key to decrease player 2's score.                                                                                              |
+| As a player, I want to reset the scores to zero.         | 1. Press the "R" key to reset the scores of both players to zero.                                                                                                                                       |
+| As a player, I want to see my score displayed on screen. | 1. The score of each player should be displayed on the screen. <br> 2. The score of player 1 should be displayed on the left side. <br> 3. The score of player 2 should be displayed on the right side. |
+| As a player, I want to exit the game.                    | 1. Press the "SPACE" key to exit the game.                                                                                                                                                              |
+|                                                          |
+
+## 2.2 Personas
+
+### 2.2.1 Persona 1: Scorekeeper Sam
+
+**Background:** Sam is a volunteer scorekeeper who helps out at local basketball games. He is responsible for keeping track of the score and updating the scoreboard during the game. Sam wants a digital scoreboard that is easy to operate and can be updated quickly during the game.
+
+**Goals:** Sam wants a digital scoreboard that is easy to operate and can be updated quickly during the game. He wants to be able to update the score for both teams with just a few button presses and display the current score for the audience to see.
+
+**Challenges:** Sam has limited experience with technology and wants a scoreboard that is easy to use and does not require a lot of technical expertise to operate. He also wants a scoreboard that is reliable and can withstand the rigors of a basketball game.
 
 # 3. Development Guide
 
@@ -78,7 +95,7 @@ for event in pygame.event.get():
 
 # 3.5 Full Code
 
-[Sample Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L9/main.py)
+[Replit Code](https://replit.com/@tlcDataScience/L9-AvatarDigitalScoreboard#main.py)
 
 # 4. Enhancement
 
@@ -89,6 +106,13 @@ for event in pygame.event.get():
 
 _When the student has additional time_
 
-[First Feature](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L9/bonus_1.py)
+| Action           | Outcome                                     |
+| ---------------- | ------------------------------------------- |
+| Press 'a'        | Increase the score of Player 1 by 1         |
+| Press 's'        | Increase the score of Player 2 by 1         |
+| Press 'z'        | Decrease the score of Player 1 by 1         |
+| Press 'x'        | Decrease the score of Player 2 by 1         |
+| Press 'r'        | Reset both Player 1 and Player 2 score to 0 |
+| Press 'Spacebar' | Exit the Scoreboard                         |
 
-[Second Feature](...) WIP
+[First Feature](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L9/bonus_1.py)
