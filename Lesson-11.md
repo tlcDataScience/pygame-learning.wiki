@@ -9,7 +9,7 @@
 
 # 1. Objective
 
-- Development Strategy - Falling blocks
+- Development Strategy - Falling Blocks
 
 - Creating a project
 
