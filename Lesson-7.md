@@ -59,6 +59,8 @@ Here are some questions
 
 ## 3.1 Opening an Image in Pygame
 
+[Cute Cat](https://github.com/tlcDataScience/pygame-learning/blob/main/Pygame%20build-up/L7/Cute%20Cat.png)
+
 ### Sample Code
 
 ```python
