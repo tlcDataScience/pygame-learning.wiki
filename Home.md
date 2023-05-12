@@ -24,13 +24,13 @@ We utilize a combination of mini-projects and projects to enable students to del
 | :----- | :------------------------------------------- | :------------------------- |
 | 1      | Pygame Basics and Keyboard Inputs            | Yes                        |
 | 2      | Pygame Input and Text                        | Yes                        |
-| 3      | Project                                      | No                         |
+| 3      | Project - Digital Scoreboard V1              | No                         |
 | 4      | Pygame Draw                                  | Yes                        |
 | 5      | Pygame Images                                | Yes                        |
-| 6      | Project                                      | No                         |
-| 7      | Creating Interactive Objects                 | Yes                        |
+| 6      | Project - Digital Scoreboard V2              | No                         |
+| 7      | Creating Interactive Objects / Timer         | Yes                        |
 | 8      | Creating Transition States / Menu Navigation | Yes                        |
-| 9      | Project                                      | No                         |
+| 9      | Project - Digital Scoreboard V3              | No                         |
 | 10     | Project - Growing Sphere                     | No                         |
 | 11     | Project - Falling Drops                      | No                         |
 | 12     | Project - Snake                              | No                         |
@@ -53,7 +53,7 @@ We utilize a combination of mini-projects and projects to enable students to del
   - Different position
 - Mini Project: Color picker v2
 
-## Lesson 3 - Project
+## Lesson 3 - Project - Digital Scoreboard V1
 
 - Development Strategy:
   - Digital Scoreboard v1 - only text
@@ -70,23 +70,23 @@ We utilize a combination of mini-projects and projects to enable students to del
 - Inserting Images
 - Mini Project: Pasting Objects (Keyboard inputs)
 
-## Lesson 6 - Project
+## Lesson 6 - Project - Digital Scoreboard V2
 
 - Development Plan
 - Digital Scoreboard + Bar
 
-## Lesson 7 - Pygame Interactive Objects
+## Lesson 7 - Creating Interactive Objects / Timer
 
 - Draw multiple objects in Pygame while also displaying text on the screen.
 - Implement dynamic bouncing of the drawn objects based on user input or pre-defined parameters.
 - Mini Project: Bouncing Ball
 
-## Lesson 8 - Creating Transition States
+## Lesson 8 - Creating Transition States / Menu Navigation
 
 - Transition of states
 - Mini Project:
 
-## Lesson 9 - Project
+## Lesson 9 - Project - Digital Scoreboard V3
 
 - Development Plan
 - Digital Scoreboard + Image + Transition
