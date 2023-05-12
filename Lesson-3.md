@@ -124,4 +124,4 @@ As a user, I want to be able change the background color of the scoreboard by pr
 
 _When the student has additional time_
 
-[Replit Code](https://raw.githubusercontent.com/tlcDataScience/pygame-learning/main/Pygame%20build-up/L3/bonus_1.py)
+[Replit Code](https://replit.com/@tlcDataScience/L3-DigitalScoreboard-Enhanced#main.py)
