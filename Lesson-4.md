@@ -16,7 +16,7 @@
 
 # 2. Recap on Pygame Basics
 
-Let's begin by running a sample code using Python pygame in the previous lessons. Copy the code below and run it in your Visual Studio Code.
+Let's begin by running a sample code using Python pygame in the previous lessons focusing on keyboard input
 
 ## 2.1 Creating Pygame Window & Background Color
 
@@ -524,4 +524,4 @@ Explanation: The parameters for the pygame.draw.ellipse() function are surface, 
 
 ---
 
-# Digital Scoreboard v3 - making better themes with shapes (Bonus)
+# 5. Mini Project - Digital Scoreboard v3 - making better themes with shapes (Bonus)
