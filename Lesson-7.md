@@ -56,7 +56,7 @@ Here are some questions
 - How do you change the dimensions of the window in the previous code?
 - How do you change the background color?
 
-# 3. Lesson
+# 3. Lesson - Images
 
 ## 3.1 Opening an Image in Pygame
 
@@ -362,7 +362,7 @@ Inside the game loop, the code handles events using pygame.event.get(). If the q
 23. Set the clock to tick at 60 frames per second using `clock.tick(60)`.
 24. Call the main() function to run the game loop.
 
-# 4. Creating a Timer
+# 4. Lesson - Creating a Timer
 
 ## 4.1.1 Step-by-step guide
 
