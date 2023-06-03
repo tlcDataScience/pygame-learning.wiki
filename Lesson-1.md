@@ -380,14 +380,14 @@ Which arguments are required when creating a new Pygame window?
 
 <ol type="a">
   <li>The window width and height</li>
-  <li>The window caption</li>
+  <li>The window function</li>
   <li>The window background color</li>
   <li>Both a and b</li>
 </ol>
 
 <details>
   <summary>Answer</summary>
-  d. Both a and b
+  a. The window width and height
 </details>
 
 ---
