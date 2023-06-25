@@ -1,3 +1,4 @@
+```python
 import pygame
 
 
@@ -88,4 +89,4 @@ while True :
   elif current_screen == 'welcome':
     welcome_screen()
   
-  # 
+```
