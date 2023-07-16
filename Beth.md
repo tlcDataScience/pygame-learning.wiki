@@ -1,3 +1,8 @@
+Loading of Images 
+https://github.com/tlcDataScience/pygame-learning/wiki/Lesson-7
+
+`https://www.vecteezy.com/vector-art/3381688-the-happy-bread-cartoon-with-running-pose`
+
 ```python
 
 import pygame
