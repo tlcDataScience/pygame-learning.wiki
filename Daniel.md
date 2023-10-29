@@ -12,23 +12,6 @@ class Screen:
     def render(self, screen):
         screen.blit(self.surface, (0, 0))
 
-class WelcomeScreen(Screen):
-    def __init__(self, width, height):
-        super().__init__(width, height)
-        self.font = pygame.font.Font(None, 72)
-        self.big_font = pygame.font.Font(None, 36)
-
-    def render(self, screen):
-        super().render(screen)
-
-        welcome_text = self.font.render("Dino Run", True, (0, 0, 0))
-        welcome_rect = welcome_text.get_rect(center=(self.width // 2, self.height // 2 - 36))
-        self.surface.blit(welcome_text, welcome_rect)
-
-        start_text = self.big_font.render("To start, press SPACE", True, (0, 0, 0))
-        start_rect = start_text.get_rect(center=(self.width // 2, self.height // 2 + 36))
-        self.surface.blit(start_text, start_rect)
-
 class Game:
     def __init__(self):
         # Initialize Pygame
@@ -55,7 +38,7 @@ class Game:
         # Set up the objects
         self.object_width, self.object_height = 50, 50
         self.object_x = self.width
-        self.object_y = self.height - self.object_height #  self.height - self.o bject_height
+        self.object_y = self.height - self.object_height
         self.object_color = self.RED
 
         # Set up game variables
@@ -130,14 +113,14 @@ class Game:
             elif self.object_color == self.GREEN:
                 self.score += 1
                 self.object_x = self.width
-                self.object_y = self.height - self.object_height # random.randint(50, self.height - self.object_height - 50)
+                self.object_y = self.height - self.object_height
                 self.object_color = self.RED if random.random() < 0.5 else self.GREEN
 
     def check_pass(self):
         # Check if the object has passed the player
         if self.object_x + self.object_width < 0:
             self.object_x = self.width
-            self.object_y = self.height - self.object_height #random.randint(50, self.height - self.object_height - 50)
+            self.object_y = self.height - self.object_height
             self.object_color = self.RED if random.random() < 0.5 else self.GREEN
 
     def render(self):
@@ -162,5 +145,4 @@ class Game:
 
 game = Game()
 game.run()
-
 ```
