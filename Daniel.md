@@ -158,9 +158,13 @@ Gameplay:
 
 Controls: Players can control the blocky character using the left and right arrow keys for horizontal movement. The spacebar allows the character to jump, providing a crucial mechanic for navigating obstacles.
 Objective: The objective of the game is to collect as many points as possible by avoiding red obstacles and colliding with green ones.
+
 Scoring: Players earn points each time they successfully pass a green obstacle. The score is displayed at the top left corner of the screen.
+
 Obstacles: Obstacles come in two colors: red and green. Red obstacles must be avoided, as colliding with them will end the game. Green obstacles, on the other hand, provide points upon successful passage.
+
 Movement: The blocky character moves horizontally at a constant speed. Jumping is the only way to navigate vertically, and players must time their jumps carefully to clear obstacles.
+
 Difficulty: As the game progresses, the speed and frequency of obstacles increase, adding an element of challenge and excitement.
 Game Over:
 
