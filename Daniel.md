@@ -175,6 +175,7 @@ Features:
 Scorekeeping: The game keeps track of the player's score, providing an incentive for replayability and competition.
 Dynamic Obstacle Generation: Obstacles are generated dynamically, ensuring a different experience in each playthrough.
 Smooth Animation: The game features smooth animations and responsive controls, enhancing the overall gameplay experience.
+
 Clean UI: The user interface is minimalistic, displaying only essential information such as the score.
 Target Audience:
 
