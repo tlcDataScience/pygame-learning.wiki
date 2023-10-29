@@ -1,3 +1,4 @@
+```python
 import pygame
 import random
 
@@ -161,3 +162,5 @@ class Game:
 
 game = Game()
 game.run()
+
+```
