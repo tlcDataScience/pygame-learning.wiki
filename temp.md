@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -124,3 +125,4 @@ df['rain'] = pd.to_numeric(df['rain'])
         </main>
     </body>
 
+```
